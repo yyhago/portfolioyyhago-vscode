@@ -12,7 +12,7 @@ export const EN_DOCS: Record<string, string> = {
 * :globe: Native Portuguese, advanced English
 * :file-pdf: {{cv-link}}
 
-> Hey, welcome! This is where I keep a bit of everything I've built, the systems I've shipped, the clients I've worked with and the tech I use every day. If your company needs a system, an integration or a website, feel free to look around and get in touch. {{cv-frase}}
+> Hey, welcome! This is where I keep a bit of everything I've built, the systems I've shipped, the clients I've worked with and the tech I use every day. If your company needs a system, an integration or a website, feel free to look around and [get in touch](#orcamento). {{cv-frase}}
 
 ## :compass: Where to start
 
@@ -85,12 +85,16 @@ I deploy and keep everything running, with Linux VPS, **Docker** and **Nginx**, 
 
 ## :comment-discussion: Let's talk?
 
-If you want to talk about architecture, automation or a project, reach me on [LinkedIn](https://www.linkedin.com/in/yhagofelipe), [GitHub](https://github.com/yyhago) or by [email](mailto:yhago.felipe.teles@gmail.com). For a quote, the fastest way is the [quote form](services.md#orcamento).
+If you're a recruiter, have a project in mind or want to talk about architecture and automation, send me a message right below. It goes straight to my inbox and I'll get back to you as soon as I can. If you prefer, reach me on [LinkedIn](https://www.linkedin.com/in/yhagofelipe), [GitHub](https://github.com/yyhago) or by [email](mailto:yhago.felipe.teles@gmail.com).
+
+[[orcamento]]
 `,
 
   "docs/experiencia.md": `# :briefcase: Experience
 
 I started as an apprentice in 2025 and since then I've worked at a consulting firm serving industrial clients, at a software house where I built the back-end of 23 client projects, and today I take care of all the technology of a company. Here's what I did at each place, with some of the systems that are live. {{cv-frase}}
+
+[:comment-discussion: Have a role or a project? Send me a message](#orcamento)
 
 ## Freecook Brasil
 
@@ -188,13 +192,7 @@ First corporate experience, working on the Cybersecurity team focused on interna
 
 Here's a selection of the projects I've delivered, from political intelligence to workplace safety and law, each with the problem that needed solving and how I solved it. Client projects live in private repositories, by contract, so when I can't show the code I show the screens. Click any image to see it larger. My personal and study projects are in [repositories.md](repositories.md), straight from GitHub.
 
-## CoJurOS, legal communication
-
-*Full Stack, in development*
-
-A system focused on legal communication that I'm building right now. Once it's live, I'll share the problem, the solution and the stack here.
-
-{{prints:cojuros|CoJurOS, system screens}}
+[:comment-discussion: Want a project like these? Tell me about yours](#orcamento)
 
 ## SafetyKeeper, workplace safety management
 
@@ -385,7 +383,7 @@ Tell me what you need right below. The message goes straight to my inbox and I'l
 
   "docs/habilidades.md": `# :tools: Skills
 
-This page is under construction. My skills are at the gym, working out to come back stronger, and they only get listed here once I really master them. If the coffee helps, I will be back soon with everything organized.
+This page is under construction. My skills are at the gym, working out to come back stronger.
 
 Want to see everything I have already worked with? Just open the [Extensions](extensoes) tab, right here on the side. Each technology has a page about where and how I used it.
 `,
@@ -559,68 +557,68 @@ const CATS: Record<string, string> = {
 };
 
 const EXT_EN: Record<string, { desc: string; about: string; name?: string; publisher?: string }> = {
-  typescript: { desc: "JavaScript with static types.", about: "The language I use the most, on the front and the back. At Freecook, CroSoften and DBS everything was written in TypeScript, with Zod validating data at the edge." },
-  javascript: { desc: "The language of the web.", about: "Where I started on the web, back at ETEC, and the base of everything I do in TypeScript." },
-  python: { desc: "Automation, data and APIs.", about: "My first job was in Python, on the Cybersecurity automations at Grupo EMS that cut 40% of the time spent on manual operations." },
-  php: { desc: "The language behind a big part of the web.", about: "Freecook's legacy e-commerce during the migration, APIs at DBS and SGI's custom WordPress theme." },
-  sql: { desc: "The language of relational databases.", about: "Modeling, indexes and queries designed for performance and auditing, as in SafetyKeeper." },
-  html5: { desc: "Markup for the web.", about: "Semantic HTML, with SEO and accessibility in mind, as on the Raquel Ribeiro landing page." },
-  css: { desc: "Styling and layout.", about: "Responsive layouts on every web project, with Tailwind and SCSS." },
-  nodejs: { desc: "JavaScript on the server.", about: "Where I spend most of my time, between APIs, queues, scheduled jobs and integrations. The base of all my TypeScript back-ends." },
-  nestjs: { desc: "Framework for scalable back-ends.", about: "What I use the most on the back-end: Freecook's platform, SafetyKeeper and the 23 CroSoften projects with Clean Architecture." },
-  expressjs: { desc: "Minimalist web framework.", about: "The back-end of the CUBE platform and of MundoPet, my final project." },
-  apisrest: { name: "REST APIs", desc: "API standard over HTTP.", about: "Versioned endpoints, standardized responses and Swagger docs on every project." },
-  prisma: { desc: "ORM with end to end types.", about: "Versioned migrations and indexed queries on the CUBE platform." },
-  typeorm: { desc: "ORM for TypeScript.", about: "Data modeling and access in NestJS projects." },
-  zod: { desc: "Validation with types.", about: "Bad data dies at the edge. Every request validated on CUBE." },
-  swagger: { desc: "API documentation.", about: "My APIs ship documented. At CroSoften the iOS and Angular teams consumed everything through Swagger." },
-  redisebullmq: { name: "Redis and BullMQ", desc: "Cache and queues.", about: "Queues and asynchronous processing at Freecook, moving heavy work out of the request." },
-  fastapi: { desc: "Fast APIs in Python.", about: "Internal APIs for the Cybersecurity team at Grupo EMS." },
-  flask: { desc: "Python microframework.", about: "Internal applications at Grupo EMS." },
-  nextjs: { desc: "The React framework for the web.", about: "The base of the platform I built at Freecook, of SafetyKeeper and of the screens I modernized at DBS. This portfolio is Next.js too." },
-  react: { desc: "Component based interfaces.", about: "CUBE's dashboards, the Raquel Ribeiro landing page and MundoPet." },
-  angular: { desc: "Google's web framework.", about: "The front-ends of the CroSoften projects, which consumed the APIs I documented in Swagger." },
-  redux: { desc: "State management.", about: "I used it on MundoPet, my final project." },
-  vite: { desc: "Fast front-end builds.", about: "The CUBE front-end and the Raquel Ribeiro landing page, with code splitting." },
-  tailwindcss: { desc: "Utility first CSS.", about: "What I use on most projects to style quickly." },
-  postgresql: { desc: "Open source relational database.", about: "My default database today: SafetyKeeper, CUBE and the DBS APIs." },
-  mysql: { desc: "Popular relational database on the web.", about: "Freecook's legacy e-commerce, the DBS APIs and SGI's website." },
-  mongodb: { desc: "Document database.", about: "I used it on MundoPet, my final project." },
-  supabase: { desc: "Postgres with a ready back-end.", about: "Data integration at Grupo EMS." },
-  firebase: { desc: "Google's app platform.", about: "Data integration at Grupo EMS." },
-  jwterbac: { name: "JWT and RBAC", desc: "Authentication and permissions.", about: "Refresh token rotation, bcrypt passwords and permissions per route and per role, as on CUBE." },
-  multitenancy: { desc: "Many clients, isolated data.", about: "On SafetyKeeper each company sees only its own data." },
-  cibersegurana: { name: "Cybersecurity", desc: "Protecting systems and data.", about: "I started on the Cybersecurity team at Grupo EMS and carry that care into system design." },
-  linuxebash: { name: "Linux and Bash", desc: "The servers' operating system.", about: "I run my own VPS and the backup routines." },
-  docker: { desc: "Containers.", about: "Everything I deploy on a VPS runs in Docker." },
-  dockercompose: { desc: "Several containers in one file.", about: "Brings up the API, database and queue together." },
-  nginx: { desc: "Web server and reverse proxy.", about: "In front of the production APIs, with SSL." },
-  vps: { desc: "Virtual private server.", about: "I run my own infrastructure, from Freecook to client projects." },
-  cloudflare: { desc: "DNS, proxy and protection.", about: "Domains and protection for Freecook's systems." },
-  pm2: { desc: "Node process manager.", about: "Node in cluster mode on the CUBE platform, using every core on the server." },
-  amazons3: { desc: "Cloud file storage.", about: "Files with presigned URLs at Freecook." },
-  cicd: { desc: "Continuous integration and delivery.", about: "Automated builds and deploys at Freecook and the automation pipelines at Grupo EMS." },
-  vercel: { desc: "Front-end deployment.", about: "The Raquel Ribeiro landing page, with a preview on every pull request. This portfolio is on Vercel too." },
-  integraodesistemas: { name: "System integration", desc: "Systems talking to each other.", about: "ERP, e-commerce, CRM and logistics integrated, with nobody copying data from one place to another." },
-  erps: { desc: "Management systems.", about: "I've integrated Bling, OMIE, ERPFLEX and Datasul/TOTVS, including the migration from ERPFLEX to OMIE without stopping sales." },
-  rdstation: { desc: "CRM and marketing.", about: "Automated flows between CRM and ERP with n8n, at Freecook." },
-  woocommerce: { desc: "E-commerce on WordPress.", about: "Maintaining Freecook's legacy e-commerce during the migration." },
-  frenet: { desc: "Shipping quotes.", about: "Logistics integration on Freecook's e-commerce." },
-  paypal: { desc: "Online payments.", about: "Payments on MundoPet, my final project." },
-  n8n: { desc: "Workflow automation.", about: "At Freecook I connect the ERP, CRM and internal systems with n8n." },
-  apify: { desc: "Data collection platform.", about: "Public data collection on the CUBE platform." },
-  googlegemini: { desc: "Google's generative AI.", about: "Sentiment analysis on CUBE and some of my own projects on GitHub." },
-  streamlit: { desc: "Data apps in Python.", about: "Internal applications at Grupo EMS and the Cyberbot interface." },
-  cleanarchitecture: { desc: "Business rules independent of the framework.", about: "Applied on the 23 CroSoften projects." },
-  arquiteturamvc: { name: "MVC architecture", desc: "Model, View and Controller.", about: "SGI's theme and layered APIs." },
-  scrum: { desc: "Agile methodology.", about: "Sprints and incremental delivery at CroSoften." },
-  kanban: { desc: "Visual task flow.", about: "Tracking parallel demands at CroSoften." },
-  git: { desc: "Version control.", about: "Small commits and messages that explain why." },
-  github: { desc: "Repositories and collaboration.", about: "Pull request flow. It's where my public repositories live." },
-  postman: { desc: "API testing.", about: "A collection for every API I build." },
-  figma: { desc: "Interface design.", about: "At CroSoften I built screens from the design team's prototypes." },
-  wordpress: { desc: "CMS.", about: "Custom PHP themes, like SGI's, and the migration to an in-house stack at Freecook." },
-  ingls: { name: "English", desc: "Advanced level.", about: "Full scholarship in the Cidadão Pró-Mundo Program at Mackenzie, through a Microsoft and SENAI partnership." },
+  typescript: { desc: "JavaScript with static types.", about: "A superset of JavaScript with static types. It catches errors before running, makes autocomplete much better and makes refactoring a large system a lot safer." },
+  javascript: { desc: "The language of the web.", about: "The language that runs in every browser and, with Node.js, on the server too. Dynamic, event driven and with the largest package ecosystem out there." },
+  python: { desc: "Automation, data and APIs.", about: "A language with simple, readable syntax, strong in automation, scripting, data and AI. There's a ready made library for almost everything." },
+  php: { desc: "The language behind a big part of the web.", about: "A server side language built for the web, the base of WordPress and of a large share of websites. Since version 8 it has types, JIT and much better performance." },
+  sql: { desc: "The language of relational databases.", about: "The standard language to query and change relational databases. Well written joins, indexes and transactions make all the difference in performance." },
+  html5: { desc: "Markup for the web.", about: "The structure of every web page. Semantic tags help Google understand the content and screen readers navigate it." },
+  css: { desc: "Styling and layout.", about: "Defines the colors, typography and layout of a page. With Grid, Flexbox and media queries, the same layout adapts from phone to desktop." },
+  nodejs: { desc: "JavaScript on the server.", about: "A runtime that runs JavaScript outside the browser, on the V8 engine. Its asynchronous, non blocking model handles many requests at once with few resources." },
+  nestjs: { desc: "Framework for scalable back-ends.", about: "A Node.js framework in TypeScript, with modules, dependency injection and decorators, inspired by Angular. It brings structure and standards to back-ends that need to grow." },
+  expressjs: { desc: "Minimalist web framework.", about: "A minimalist Node.js framework with simple routes and middleware. It's the base of much of the ecosystem and doesn't impose a structure." },
+  apisrest: { name: "REST APIs", desc: "API standard over HTTP.", about: "An architectural style where resources live at URLs and are handled with HTTP verbs. Easy to consume from the web, a phone or another system." },
+  prisma: { desc: "ORM with end to end types.", about: "An ORM for Node.js and TypeScript that generates a typed client from the schema, with versioned migrations and queries with autocomplete." },
+  typeorm: { desc: "ORM for TypeScript.", about: "An ORM for TypeScript based on entities and decorators, supporting several relational databases. It fits naturally with NestJS." },
+  zod: { desc: "Validation with types.", about: "A schema validation library with type inference. One schema validates data at runtime and also generates the TypeScript type." },
+  swagger: { desc: "API documentation.", about: "OpenAPI tooling that generates interactive API docs, with routes, parameters and responses you can try right in the browser." },
+  redisebullmq: { name: "Redis and BullMQ", desc: "Cache and queues.", about: "Redis is an in-memory database used for caching and queues. BullMQ runs on top of it to process background jobs with retries, priorities and scheduling." },
+  fastapi: { desc: "Fast APIs in Python.", about: "A modern, asynchronous Python framework for APIs, with Pydantic validation and OpenAPI docs generated automatically." },
+  flask: { desc: "Python microframework.", about: "A light and flexible Python microframework. It starts minimal and grows with extensions as the application needs." },
+  nextjs: { desc: "The React framework for the web.", about: "A React framework with server rendering, static generation and folder based routing. It delivers fast pages that Google indexes well." },
+  react: { desc: "Component based interfaces.", about: "A library for building interfaces with reusable components and state. The screen updates on its own when the data changes." },
+  angular: { desc: "Google's web framework.", about: "Google's complete TypeScript framework, with dependency injection, routing and forms built in. Widely used in corporate systems." },
+  redux: { desc: "State management.", about: "Keeps the application's global state in a single, predictable store that only changes through actions. It makes it easy to find out what changed and why." },
+  vite: { desc: "Fast front-end builds.", about: "A build tool and dev server with near instant hot reload. It uses native ES modules in development and Rollup for the build." },
+  tailwindcss: { desc: "Utility first CSS.", about: "A utility first CSS framework, where styles go straight into the HTML classes. It avoids forgotten CSS and keeps the design consistent." },
+  postgresql: { desc: "Open source relational database.", about: "A robust open source relational database, with ACID transactions, JSONB, advanced indexes and extensions. It handles anything from small projects to critical systems." },
+  mysql: { desc: "Popular relational database on the web.", about: "One of the most used relational databases on the web, simple to run and fast at reads. It's the base of WordPress and of many online stores." },
+  mongodb: { desc: "Document database.", about: "A NoSQL database built on JSON documents, with a flexible schema. A good fit for data whose structure changes often." },
+  supabase: { desc: "Postgres with a ready back-end.", about: "An open source platform on top of PostgreSQL, with authentication, storage, an automatic API and realtime ready to use." },
+  firebase: { desc: "Google's app platform.", about: "Google's platform with a realtime database, authentication, hosting and serverless functions, all managed." },
+  jwterbac: { name: "JWT and RBAC", desc: "Authentication and permissions.", about: "JWT is a signed token that carries the user's identity without keeping a session on the server. RBAC controls access by role, defining what each role can do." },
+  multitenancy: { desc: "Many clients, isolated data.", about: "An architecture where a single application serves several clients, with each one's data isolated. It lowers costs and makes keeping everything up to date easier." },
+  cibersegurana: { name: "Cybersecurity", desc: "Protecting systems and data.", about: "The practice of protecting systems, networks and data from unauthorized access and attacks, with authentication, encryption, input validation and monitoring." },
+  linuxebash: { name: "Linux and Bash", desc: "The servers' operating system.", about: "The operating system of most of the world's servers. With Bash, deploys, backups and maintenance become automatic scripts." },
+  docker: { desc: "Containers.", about: "Packages the application with everything it needs in a container, which runs the same on the developer's machine and on the server." },
+  dockercompose: { desc: "Several containers in one file.", about: "Describes several containers in a single YAML file, like the API, database and queue, and brings them all up with one command." },
+  nginx: { desc: "Web server and reverse proxy.", about: "A high performance web server and reverse proxy. It serves static files, handles SSL and routes requests between applications." },
+  vps: { desc: "Virtual private server.", about: "A virtual private server, with dedicated resources and root access. More control and a lower cost than many managed platforms." },
+  cloudflare: { desc: "DNS, proxy and protection.", about: "A global network that sits in front of the site, with DNS, CDN, SSL and DDoS protection. It makes sites faster and safer." },
+  amazons3: { desc: "Cloud file storage.", about: "AWS object storage, durable and scalable. With presigned URLs, uploads and downloads go straight to S3 without passing through the API." },
+  cicd: { desc: "Continuous integration and delivery.", about: "Continuous integration and delivery: every push triggers automatic builds, tests and deploys. Fewer manual mistakes and more frequent releases." },
+  vercel: { desc: "Front-end deployment.", about: "A deployment platform for front-ends and Next.js, with a global CDN, automatic HTTPS and a preview for every pull request." },
+  integraodesistemas: { name: "System integration", desc: "Systems talking to each other.", about: "Making different systems exchange data on their own, through APIs, webhooks or queues. It ends the rework of copying information from one place to another." },
+  erps: { publisher: "Bling, OMIE, ERPFLEX and TOTVS", desc: "Management systems.", about: "Management systems that centralize stock, sales, finance and taxes. Integrating the ERP with the store and the CRM keeps the numbers the same everywhere." },
+  rdstation: { desc: "CRM and marketing.", about: "A Brazilian CRM and marketing automation platform, for managing leads, sales funnels and email campaigns." },
+  woocommerce: { desc: "E-commerce on WordPress.", about: "A plugin that turns WordPress into an online store, with catalog, cart, payments and a REST API for integrations." },
+  frenet: { desc: "Shipping quotes.", about: "A shipping management platform that quotes several carriers at once and returns price and delivery time to the checkout." },
+  stripe: { desc: "Payments infrastructure.", about: "A payments platform with well documented APIs for checkout, subscriptions and recurring billing, with webhooks to track every transaction." },
+  paypal: { desc: "Online payments.", about: "A digital wallet and payment gateway accepted worldwide, with its own checkout and buyer protection." },
+  n8n: { desc: "Workflow automation.", about: "An open source workflow automation tool, with a visual editor and hundreds of integrations. It can run on your own server and takes code when needed." },
+  apify: { desc: "Data collection platform.", about: "A platform to collect web data at scale, with ready made scrapers (actors), scheduling and data delivery through an API." },
+  googlegemini: { desc: "Google's generative AI.", about: "Google's family of generative AI models, which understand text, images and code. Through the API they summarize, classify and analyze sentiment." },
+  streamlit: { desc: "Data apps in Python.", about: "A Python framework that turns scripts into interactive web apps, without writing HTML or JavaScript. Great for dashboards and internal tools." },
+  cleanarchitecture: { desc: "Business rules independent of the framework.", about: "Organizes the system in layers, with the business rules at the center, independent of framework, database or interface. Testing and swapping parts gets easier." },
+  arquiteturamvc: { name: "MVC architecture", desc: "Model, View and Controller.", about: "A pattern that separates the data (Model), the interface (View) and the flow (Controller), so each part can change without breaking the others." },
+  scrum: { desc: "Agile methodology.", about: "An agile framework with short sprints, defined roles and ceremonies like the daily, review and retrospective. It delivers value in cycles and corrects course quickly." },
+  kanban: { desc: "Visual task flow.", about: "A visual method for managing work, with status columns and a limit on work in progress. It keeps bottlenecks in plain sight." },
+  git: { desc: "Version control.", about: "A distributed version control system. It keeps the history of every change and lets you work on branches without getting in anyone's way." },
+  github: { desc: "Repositories and collaboration.", about: "A code hosting platform built on Git, with pull requests, code review, issues and GitHub Actions for CI/CD." },
+  postman: { desc: "API testing.", about: "A tool to test and document APIs, with request collections, environment variables and automated tests." },
+  figma: { desc: "Interface design.", about: "A browser based interface design tool, with interactive prototypes and real time collaboration between design and development." },
+  wordpress: { desc: "CMS.", about: "The CMS behind a large share of the internet's websites. A simple admin for whoever edits the content, and PHP themes and plugins to customize it." },
+  ingls: { name: "English", desc: "Advanced level.", about: "Advanced level, with fluent reading of technical documentation and conversation. Full scholarship in the Cidadão Pró-Mundo Program at Mackenzie." },
 };
 
 const EXT_LIST: Record<Locale, Ext[]> = {
@@ -645,8 +643,7 @@ DBS System Consultoria   Full Stack       Sep 2025 to Dec 2025
 Grupo EMS                IT Apprentice    Jan 2025 to Sep 2025
 
 To see more, type open experience.md`,
-  projetos: `CoJurOS        legal communication, in development
-SafetyKeeper   multitenant safety management (NestJS, Next.js, PostgreSQL)
+  projetos: `SafetyKeeper   multitenant safety management (NestJS, Next.js, PostgreSQL)
 CUBE           political analysis with AI (React, Node.js, PostgreSQL, Gemini)
 Law firm       landing page with Lighthouse above 95 (React, Vite)
 SGI            WordPress website with a custom theme (PHP, MySQL)
@@ -672,10 +669,10 @@ back-end     Node.js, NestJS, Express, REST APIs, Prisma, TypeORM, Zod,
 front-end    Next.js, React, Angular, Redux, Vite, Tailwind CSS
 databases    PostgreSQL, MySQL, MongoDB, Supabase, Firebase
 security     JWT, RBAC, multitenancy, bcrypt
-infra        Linux, Docker, Docker Compose, Nginx, VPS, Cloudflare, PM2,
+infra        Linux, Docker, Docker Compose, Nginx, VPS, Cloudflare,
              AWS S3, CI/CD, Vercel
 integrations OMIE, ERPFLEX, Datasul/TOTVS, Bling, RD Station, WooCommerce,
-             Frenet, payments
+             Frenet, Stripe, PayPal
 automation   n8n, Apify, Google Gemini, Streamlit
 practices    Clean Architecture, MVC, Scrum, Kanban
 tools        Git, GitHub, Postman, Figma, WordPress

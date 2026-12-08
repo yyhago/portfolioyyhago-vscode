@@ -66,7 +66,6 @@ export function Icon({ name }: { name: string }) {
   return <i className={`codicon codicon-${name}`} />;
 }
 
-// só ícones de marca e de link externo; o resto some, os títulos usam linha de cor
 const KEEP_ICONS = new Set(["link-external", "github", "linkedin", "instagram", "mail"]);
 
 type Ctx = { open: (path: string) => void; isFile: (path: string) => boolean; L: (pt: string, en: string) => string };
@@ -157,6 +156,7 @@ export default function Markdown({ src, open }: { src: string; open: (path: stri
       i++;
     } else if (b.t === "h") {
       const H = (["h1", "h2", "h3"] as const)[b.level - 1];
+      if (b.level === 2 && nodes.length) nodes.push(<hr key={`sep${i}`} className="md-sep" />);
       nodes.push(
         <H key={i} id={headingId(b.text)}>
           {inline(b.text, ctx)}
@@ -164,7 +164,7 @@ export default function Markdown({ src, open }: { src: string; open: (path: stri
       );
     } else if (b.t === "p" && b.text === "[[contribuicoes]]") {
       if (gh?.contributions) nodes.push(<Contributions key={i} days={gh.contributions.days} locale={locale} />);
-    } else if (b.t === "p" && b.text === "[[orcamento]]") nodes.push(<QuoteForm key={i} />);
+    } else if (b.t === "p" && /^\[\[orcamento(:vaga)?\]\]$/.test(b.text)) nodes.push(<QuoteForm key={i} vaga={b.text.includes(":vaga")} />);
     else if (b.t === "p" && b.text === "[[depoimentos]]") nodes.push(<Testimonials key={i} locale={locale} />);
     else if (b.t === "p") nodes.push(<p key={i} className={onlyChips(b.text) ? "md-chips" : undefined}>{inline(b.text, ctx)}</p>);
     else if (b.t === "ul" || b.t === "ol") {

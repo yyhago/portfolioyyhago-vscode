@@ -406,6 +406,13 @@ export default function VSCode(p: Props) {
         <button className="sb sb-guide" title={L("Guia de navegação", "Navigation guide")} onClick={() => setTourOn(true)}>
           <i className="codicon codicon-question" /> {L("Guia", "Guide")}
         </button>
+        <button
+          className="sb sb-cta"
+          title={L("Mandar uma mensagem para o Yhago", "Send Yhago a message")}
+          onClick={() => open(file?.content.includes("[[orcamento") ? `${file.path}#orcamento` : "contato.md#orcamento")}
+        >
+          <i className="codicon codicon-mail" /> {L("Fale comigo", "Contact me")}
+        </button>
         <span style={{ flex: 1 }} />
         {file && !file.href && !(file.path.endsWith(".md") && !raw.has(file.path)) && (
           <>

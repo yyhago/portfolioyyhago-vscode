@@ -1912,6 +1912,26 @@ body {
   padding-left: 11px;
   border-left: 3px solid #6796e6;
 }
+.md-sep {
+  position: relative;
+  height: 1px;
+  margin: 46px 0 34px;
+  border: 0;
+  overflow: visible;
+  background: linear-gradient(90deg, transparent, rgba(55, 148, 255, 0.5) 18%, rgba(55, 148, 255, 0.5) 82%, transparent);
+}
+.md-sep::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 7px;
+  height: 7px;
+  background: #1e1e1e;
+  border: 1px solid #3794ff;
+  box-shadow: 0 0 0 5px #1e1e1e;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
 .vsc .md h1 .codicon,
 .vsc .md h2 .codicon,
 .vsc .md h3 .codicon {
@@ -2341,6 +2361,14 @@ body {
 }
 .vsc .sb.sb-guide {
   font-weight: 600;
+}
+.vsc .sb.sb-cta {
+  margin-left: 4px;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.18);
+}
+.vsc .sb.sb-cta:hover {
+  background: rgba(255, 255, 255, 0.3);
 }
 
 .xp-lang {

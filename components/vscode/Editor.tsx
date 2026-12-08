@@ -327,7 +327,7 @@ function ExtPage({ ext, api }: { ext: Ext; api: Api }) {
         <span>{L("LOG DE MUDANÇAS", "CHANGELOG")}</span>
       </div>
       <div className="ep-body">
-        <h2>{L(`${ext.name} no meu dia a dia`, `${ext.name} in my day to day`)}</h2>
+        <h2>{L(`Sobre ${ext.name}`, `About ${ext.name}`)}</h2>
         <p>{ext.about}</p>
       </div>
     </div>

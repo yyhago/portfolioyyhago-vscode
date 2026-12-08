@@ -478,7 +478,7 @@ export default function Desktop({ live }: { live: Record<Locale, Live> }) {
       )}
       {off === "seguro" && (
         <div className="xp-safe" onClick={() => setOff(null)} title={L("Clique para ligar de novo", "Click to turn it back on")}>
-          <p>{L("É seguro desligar o computador.", "It's now safe to turn off your computer.")}</p>
+          <p>{L("Muito obrigado por estar aqui", "Thank you very much for being here")}</p>
           <small>{L("Pode fechar esta aba. Ou clique para ligar de novo.", "You can close this tab. Or click to turn it back on.")}</small>
         </div>
       )}

@@ -51,6 +51,9 @@ assert.ok(get("docs/projetos.md").includes("![Site da CUBE Inteligência, client
 assert.ok(get("docs/projetos.md").includes("![CUBE, telas da plataforma](/projetos/cube-1.png)"), "print do projeto não pega a legenda do site do cliente");
 assert.equal(get("docs/projetos.md").split("/projetos/mundopet-").length - 1, 2);
 assert.ok(!on.some((f) => f.content.includes("{{")), "nenhum token sobrando");
+assert.ok(get("docs/projetos.md").trimEnd().endsWith("[[orcamento]]"), "formulário no fim de projetos, depois do GitHub");
+assert.ok(get("docs/experiencia.md").includes("[[orcamento:vaga]]") && get("docs/curriculo.md").includes("[[orcamento:vaga]]"), "versão para recrutador");
+for (const f of on) assert.ok((f.content.match(/\[\[orcamento/g) ?? []).length <= 1, `um formulário só em ${f.path}`);
 
 const { EN_DOCS, extensionsFor } = await import("../components/vscode/data-en.ts");
 const { files: ptBase, extensions } = await import("../components/vscode/data.ts");

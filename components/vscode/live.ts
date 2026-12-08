@@ -134,6 +134,27 @@ function curriculo(cvs: Cv[], locale: Locale) {
   return out.join("\n");
 }
 
+function cta(kind: "vaga" | "projeto", locale: Locale) {
+  const L = pick(locale);
+  const [title, text] =
+    kind === "vaga"
+      ? [
+          L("Vamos trabalhar juntos?", "Shall we work together?"),
+          L(
+            "Se você é recrutador e tem uma vaga, CLT ou PJ, ou se tem um projeto em mente, me manda uma mensagem aqui embaixo. Ela chega direto no meu e-mail e eu respondo assim que puder.",
+            "If you're a recruiter with an open role, full time or contract, or you have a project in mind, send me a message right below. It goes straight to my inbox and I'll get back to you as soon as I can.",
+          ),
+        ]
+      : [
+          L("Quer um projeto assim?", "Want a project like these?"),
+          L(
+            "Se a sua empresa tem um problema parecido com algum desses, me conta aqui embaixo. A mensagem chega direto no meu e-mail e eu respondo assim que puder.",
+            "If your company has a problem like one of these, tell me about it right below. The message goes straight to my inbox and I'll get back to you as soon as I can.",
+          ),
+        ];
+  return `\n## :comment-discussion: ${title}\n\n${text}\n\n[[orcamento${kind === "vaga" ? ":vaga" : ""}]]\n`;
+}
+
 function depoimentos(locale: Locale) {
   if (!PUBLICADOS.length) return "";
   const L = pick(locale);
@@ -174,9 +195,11 @@ export function buildFiles(gh: GitHubData | null, cvs: Cv[], images: string[] = 
       const featured = gh.repos.filter((r) => r.topics.includes(FEATURED_TOPIC));
       if (featured.length) content += `\n## :star-full: ${L("Em destaque no GitHub", "Featured on GitHub")}\n\n${featured.map((r) => repoBlock(r, locale)).join("\n\n")}\n`;
     }
+    if (f.path === `${DOCS}projetos.md`) content += cta("projeto", locale);
+    if (f.path === `${DOCS}experiencia.md`) content += cta("vaga", locale);
     return { ...f, content };
   });
-  const extra: VFile[] = [{ path: `${DOCS}curriculo.md`, content: curriculo(cvs, locale), git: cvs.length ? undefined : "U" }];
+  const extra: VFile[] = [{ path: `${DOCS}curriculo.md`, content: curriculo(cvs, locale) + cta("vaga", locale), git: cvs.length ? undefined : "U" }];
   if (gh) extra.push({ path: `${DOCS}atividade.md`, content: atividade(gh, locale) });
   files.splice(files.findIndex((f) => f.path === `${DOCS}contato.md`), 0, ...extra);
   const pdfs: VFile[] = cvs.map((cv) => ({ path: `${CV_DIR}${cv.name}`, content: "", href: cv.href, git: "U" }));

@@ -40,7 +40,7 @@ export const files: VFile[] = [
 * :globe: Português nativo, inglês avançado
 * :file-pdf: {{cv-link}}
 
-> Opa, tudo bem? Seja bem-vindo! Aqui eu guardo um pouco de tudo que construí, os sistemas que coloquei no ar, os clientes que atendi e as tecnologias do meu dia a dia. Se a sua empresa precisa de um sistema, de uma integração ou de um site, fica à vontade para fuçar e me chamar. {{cv-frase}}
+> Opa, tudo bem? Seja bem-vindo! Aqui eu guardo um pouco de tudo que construí, os sistemas que coloquei no ar, os clientes que atendi e as tecnologias do meu dia a dia. Se a sua empresa precisa de um sistema, de uma integração ou de um site, fica à vontade para fuçar e [me chamar](#orcamento). {{cv-frase}}
 
 ## :compass: Por onde começar
 
@@ -113,7 +113,9 @@ Coloco e mantenho tudo no ar, com VPS Linux, **Docker** e **Nginx**, SSL, Cloudf
 
 ## :comment-discussion: Vamos conversar?
 
-Se quiser trocar uma ideia sobre arquitetura, automação ou algum projeto, me chama no [LinkedIn](https://www.linkedin.com/in/yhagofelipe), no [GitHub](https://github.com/yyhago) ou por [e-mail](mailto:yhago.felipe.teles@gmail.com). Se for orçamento, o caminho mais rápido é o [formulário de orçamento](servicos.md#orcamento).
+Se você é recrutador, tem um projeto em mente ou quer trocar uma ideia sobre arquitetura e automação, me manda uma mensagem aqui embaixo. Ela chega direto no meu e-mail e eu respondo assim que puder. Se preferir, me chama no [LinkedIn](https://www.linkedin.com/in/yhagofelipe), no [GitHub](https://github.com/yyhago) ou por [e-mail](mailto:yhago.felipe.teles@gmail.com).
+
+[[orcamento]]
 `,
   },
   {
@@ -121,6 +123,8 @@ Se quiser trocar uma ideia sobre arquitetura, automação ou algum projeto, me c
     content: `# :briefcase: Experiência
 
 Comecei como jovem aprendiz em 2025 e, de lá para cá, passei por uma consultoria que atende indústrias, por uma software house onde desenvolvi o back-end de 23 projetos de clientes, e hoje cuido de toda a tecnologia de uma empresa. Aqui está o que eu fiz em cada lugar, com alguns dos sistemas que estão no ar. {{cv-frase}}
+
+[:comment-discussion: Tem uma vaga ou um projeto? Me mande uma mensagem](#orcamento)
 
 ## Freecook Brasil
 
@@ -221,13 +225,7 @@ Primeira experiência corporativa, atuando no time de Cibersegurança com foco e
 
 Aqui está uma seleção dos projetos que entreguei, de inteligência política a segurança do trabalho e advocacia, cada um com o problema que precisava ser resolvido e como eu resolvi. Projeto de cliente fica em repositório privado, por contrato, então quando não dá para mostrar o código eu mostro as telas. Clica em qualquer imagem para ver maior. Meus projetos pessoais e de estudo ficam em [repositorios.md](repositorios.md), direto do GitHub.
 
-## CoJurOS, comunicação jurídica
-
-*Full Stack, em desenvolvimento*
-
-Sistema voltado para comunicação jurídica, que estou desenvolvendo agora. Assim que estiver no ar, conto aqui o problema, a solução e a stack.
-
-{{prints:cojuros|CoJurOS, telas do sistema}}
+[:comment-discussion: Quer um projeto assim? Me conte o seu](#orcamento)
 
 ## SafetyKeeper, gestão de SST
 
@@ -423,7 +421,7 @@ Me conta o que você precisa aqui embaixo. A mensagem chega direto no meu e-mail
     path: "docs/habilidades.md",
     content: `# :tools: Habilidades
 
-Esta página está em obras. As habilidades estão na academia, malhando para voltar mais fortes, e só entram aqui quando eu dominar de verdade. Se o café ajudar, volto logo com tudo organizado.
+Esta página está em obras. As habilidades estão na academia, malhando para voltar mais fortes.
 
 Quer ver tudo o que eu já trabalhei? É só abrir a aba [Extensões](extensoes), aqui do lado. Cada tecnologia tem uma página contando onde e como eu usei.
 `,
@@ -800,78 +798,78 @@ const ext = (cat: string, name: string, publisher: string, label: string, bg: st
 });
 
 export const extensions: Ext[] = [
-  ext("Linguagens", "TypeScript", "Microsoft", "TS", "#3178c6", "#fff", "JavaScript com tipagem estática.", "É a linguagem que eu mais uso, no front e no back. Na Freecook, na CroSoften e na DBS, tudo foi escrito em TypeScript, com Zod validando os dados na entrada."),
-  ext("Linguagens", "JavaScript", "Ecma International", "JS", "#f7df1e", "#000", "A linguagem da web.", "Foi por onde eu comecei na web, ainda na ETEC, e é a base de tudo que eu faço em TypeScript."),
-  ext("Linguagens", "Python", "Python Software Foundation", "Py", "#3776ab", "#ffd43b", "Automação, dados e APIs.", "Meu primeiro trabalho foi com Python, nas automações da Cibersegurança do Grupo EMS que cortaram 40% do tempo de operações manuais."),
-  ext("Linguagens", "PHP", "The PHP Group", "php", "#777bb4", "#fff", "A linguagem que move boa parte da web.", "E-commerce legado da Freecook durante a migração, APIs na DBS e o tema próprio em WordPress da SGI."),
-  ext("Linguagens", "SQL", "ISO/IEC", "SQL", "#4479a1", "#fff", "A linguagem dos bancos relacionais.", "Modelagem, índices e consultas pensados para performance e auditoria, como no SafetyKeeper."),
-  ext("Linguagens", "HTML5", "W3C", "H5", "#e34f26", "#fff", "Marcação da web.", "HTML semântico, pensando em SEO e acessibilidade, como na landing page da Raquel Ribeiro."),
-  ext("Linguagens", "CSS", "W3C", "CSS", "#1572b6", "#fff", "Estilo e layout.", "Layout responsivo em todo projeto web, com Tailwind e SCSS."),
+  ext("Linguagens", "TypeScript", "Microsoft", "TS", "#3178c6", "#fff", "JavaScript com tipagem estática.", "Superset do JavaScript com tipagem estática. Pega erro antes de rodar, melhora muito o autocomplete e deixa refatorar um sistema grande bem mais seguro."),
+  ext("Linguagens", "JavaScript", "Ecma International", "JS", "#f7df1e", "#000", "A linguagem da web.", "A linguagem que roda em todo navegador e, com Node.js, também no servidor. Dinâmica, orientada a eventos e com o maior ecossistema de pacotes que existe."),
+  ext("Linguagens", "Python", "Python Software Foundation", "Py", "#3776ab", "#ffd43b", "Automação, dados e APIs.", "Linguagem de sintaxe simples e legível, forte em automação, scripts, dados e IA. Tem biblioteca pronta para quase tudo."),
+  ext("Linguagens", "PHP", "The PHP Group", "php", "#777bb4", "#fff", "A linguagem que move boa parte da web.", "Linguagem de servidor feita para a web, base do WordPress e de boa parte dos sites. A partir da versão 8 ganhou tipagem, JIT e muito mais performance."),
+  ext("Linguagens", "SQL", "ISO/IEC", "SQL", "#4479a1", "#fff", "A linguagem dos bancos relacionais.", "Linguagem padrão para consultar e alterar bancos relacionais. Joins, índices e transações bem escritos fazem toda a diferença na performance."),
+  ext("Linguagens", "HTML5", "W3C", "H5", "#e34f26", "#fff", "Marcação da web.", "A estrutura de toda página web. Com tags semânticas, ajuda o Google a entender o conteúdo e os leitores de tela a navegar."),
+  ext("Linguagens", "CSS", "W3C", "CSS", "#1572b6", "#fff", "Estilo e layout.", "Define cor, tipografia e layout das páginas. Com Grid, Flexbox e media queries, o mesmo layout se adapta do celular ao monitor."),
 
-  ext("Back-end", "Node.js", "OpenJS Foundation", "node", "#2b3a2b", "#8cc84b", "JavaScript no servidor.", "Onde eu passo a maior parte do tempo, entre API, fila, job agendado e integração. Base de todos os meus back-ends em TypeScript."),
-  ext("Back-end", "NestJS", "NestJS", "Ns", "#1a1a1a", "#ea2845", "Framework para back-end escalável.", "É o que mais uso no back-end: a plataforma da Freecook, o SafetyKeeper e os 23 projetos da CroSoften com Clean Architecture."),
-  ext("Back-end", "Express.js", "OpenJS Foundation", "ex", "#353535", "#fff", "Framework web minimalista.", "Back-end da plataforma da CUBE e do MundoPet, meu TCC."),
-  ext("Back-end", "APIs REST", "REST", "API", "#0a5c91", "#fff", "Padrão de APIs sobre HTTP.", "Endpoints versionados, respostas padronizadas e documentação no Swagger em todos os projetos."),
-  ext("Back-end", "Prisma", "Prisma Data", "Pr", "#0c344b", "#fff", "ORM com tipagem de ponta a ponta.", "Migrations versionadas e consultas com índices na plataforma da CUBE."),
-  ext("Back-end", "TypeORM", "TypeORM", "TO", "#e83524", "#fff", "ORM para TypeScript.", "Modelagem e acesso a dados em projetos NestJS."),
-  ext("Back-end", "Zod", "Colin McDonnell", "Zod", "#274d82", "#fff", "Validação com tipagem.", "O dado errado morre na entrada. Validação de todas as requisições na CUBE."),
-  ext("Back-end", "Swagger", "SmartBear", "Sw", "#173647", "#85ea2d", "Documentação de APIs.", "Minhas APIs saem documentadas. Na CroSoften o time de iOS e o de Angular consumiam tudo pelo Swagger."),
-  ext("Back-end", "Redis e BullMQ", "Redis Ltd.", "Rd", "#dc382d", "#fff", "Cache e filas.", "Filas e processamento assíncrono na Freecook, para tirar tarefa pesada de dentro da requisição."),
-  ext("Back-end", "FastAPI", "Sebastián Ramírez", "FA", "#009688", "#fff", "APIs rápidas em Python.", "APIs internas na Cibersegurança do Grupo EMS."),
-  ext("Back-end", "Flask", "Pallets", "Fl", "#000", "#fff", "Microframework em Python.", "Aplicações internas no Grupo EMS."),
+  ext("Back-end", "Node.js", "OpenJS Foundation", "node", "#2b3a2b", "#8cc84b", "JavaScript no servidor.", "Runtime que executa JavaScript fora do navegador, no motor V8. O modelo assíncrono e não bloqueante aguenta muita requisição ao mesmo tempo com pouco recurso."),
+  ext("Back-end", "NestJS", "NestJS", "Ns", "#1a1a1a", "#ea2845", "Framework para back-end escalável.", "Framework Node.js em TypeScript, com módulos, injeção de dependência e decorators, inspirado no Angular. Dá estrutura e padrão para back-ends que precisam crescer."),
+  ext("Back-end", "Express.js", "OpenJS Foundation", "ex", "#353535", "#fff", "Framework web minimalista.", "Framework minimalista para Node.js, com rotas e middlewares simples. É a base de boa parte do ecossistema e não impõe estrutura."),
+  ext("Back-end", "APIs REST", "REST", "API", "#0a5c91", "#fff", "Padrão de APIs sobre HTTP.", "Estilo de arquitetura em que os recursos ficam em URLs e são manipulados com os verbos HTTP. Simples de consumir pela web, pelo celular ou por outro sistema."),
+  ext("Back-end", "Prisma", "Prisma Data", "Pr", "#0c344b", "#fff", "ORM com tipagem de ponta a ponta.", "ORM para Node.js e TypeScript que gera um cliente tipado a partir do schema, com migrations versionadas e consultas com autocomplete."),
+  ext("Back-end", "TypeORM", "TypeORM", "TO", "#e83524", "#fff", "ORM para TypeScript.", "ORM para TypeScript baseado em entidades e decorators, com suporte a vários bancos relacionais. Se integra de forma natural com o NestJS."),
+  ext("Back-end", "Zod", "Colin McDonnell", "Zod", "#274d82", "#fff", "Validação com tipagem.", "Biblioteca de validação de schemas com inferência de tipos. Um schema só valida o dado em tempo de execução e ainda gera o tipo TypeScript."),
+  ext("Back-end", "Swagger", "SmartBear", "Sw", "#173647", "#85ea2d", "Documentação de APIs.", "Ferramentas do padrão OpenAPI que geram a documentação interativa da API, com rotas, parâmetros e respostas que dá para testar direto no navegador."),
+  ext("Back-end", "Redis e BullMQ", "Redis Ltd.", "Rd", "#dc382d", "#fff", "Cache e filas.", "Redis é um banco em memória, usado como cache e fila. O BullMQ roda sobre ele para processar jobs em segundo plano, com retry, prioridade e agendamento."),
+  ext("Back-end", "FastAPI", "Sebastián Ramírez", "FA", "#009688", "#fff", "APIs rápidas em Python.", "Framework Python moderno e assíncrono para APIs, com validação pelo Pydantic e documentação OpenAPI gerada sozinha."),
+  ext("Back-end", "Flask", "Pallets", "Fl", "#000", "#fff", "Microframework em Python.", "Microframework Python leve e flexível. Começa com o mínimo e cresce com extensões conforme a aplicação pede."),
 
-  ext("Front-end", "Next.js", "Vercel", "N", "#000", "#fff", "O framework React para a web.", "Base da plataforma que construí na Freecook, do SafetyKeeper e das telas que modernizei na DBS. Este portfólio também é Next.js."),
-  ext("Front-end", "React", "Meta", "Re", "#20232a", "#61dafb", "Interfaces com componentes.", "Dashboards da CUBE, a landing page da Raquel Ribeiro e o MundoPet."),
-  ext("Front-end", "Angular", "Google", "A", "#dd0031", "#fff", "Framework web do Google.", "Front-ends dos projetos da CroSoften, que consumiam as APIs que eu documentava no Swagger."),
-  ext("Front-end", "Redux", "Redux Team", "Rx", "#764abc", "#fff", "Gerenciamento de estado.", "Usei no MundoPet, meu TCC."),
-  ext("Front-end", "Vite", "VoidZero", "Vi", "#646cff", "#fff", "Build rápido para o front-end.", "Front-end da CUBE e da landing page da Raquel Ribeiro, com code splitting."),
-  ext("Front-end", "Tailwind CSS", "Tailwind Labs", "Tw", "#0b1120", "#38bdf8", "CSS utilitário.", "É o que eu uso na maioria dos projetos para estilizar rápido."),
+  ext("Front-end", "Next.js", "Vercel", "N", "#000", "#fff", "O framework React para a web.", "Framework React com renderização no servidor, geração estática e rotas por pastas. Entrega páginas rápidas e bem indexadas pelo Google."),
+  ext("Front-end", "React", "Meta", "Re", "#20232a", "#61dafb", "Interfaces com componentes.", "Biblioteca para criar interfaces com componentes reutilizáveis e estado. A tela se atualiza sozinha quando os dados mudam."),
+  ext("Front-end", "Angular", "Google", "A", "#dd0031", "#fff", "Framework web do Google.", "Framework completo do Google, em TypeScript, com injeção de dependência, rotas e formulários prontos. Muito usado em sistemas corporativos."),
+  ext("Front-end", "Redux", "Redux Team", "Rx", "#764abc", "#fff", "Gerenciamento de estado.", "Guarda o estado global da aplicação em um store único e previsível, que só muda por actions. Facilita descobrir o que mudou e por quê."),
+  ext("Front-end", "Vite", "VoidZero", "Vi", "#646cff", "#fff", "Build rápido para o front-end.", "Ferramenta de build e servidor de desenvolvimento com hot reload quase instantâneo. Usa ES modules nativos no desenvolvimento e Rollup no build."),
+  ext("Front-end", "Tailwind CSS", "Tailwind Labs", "Tw", "#0b1120", "#38bdf8", "CSS utilitário.", "Framework de CSS utilitário, em que o estilo vai direto nas classes do HTML. Evita CSS esquecido e mantém o design consistente."),
 
-  ext("Bancos de dados", "PostgreSQL", "PostgreSQL Global Development Group", "Pg", "#336791", "#fff", "Banco relacional open source.", "Meu banco padrão hoje: SafetyKeeper, CUBE e as APIs da DBS."),
-  ext("Bancos de dados", "MySQL", "Oracle", "My", "#00758f", "#f29111", "Banco relacional popular na web.", "E-commerce legado da Freecook, APIs da DBS e o site da SGI."),
-  ext("Bancos de dados", "MongoDB", "MongoDB Inc.", "Mg", "#023430", "#00ed64", "Banco de documentos.", "Usei no MundoPet, meu TCC."),
-  ext("Bancos de dados", "Supabase", "Supabase", "Sb", "#1c1c1c", "#3ecf8e", "Postgres com back-end pronto.", "Integração de dados no Grupo EMS."),
-  ext("Bancos de dados", "Firebase", "Google", "Fb", "#1a2b34", "#ffca28", "Plataforma de apps do Google.", "Integração de dados no Grupo EMS."),
+  ext("Bancos de dados", "PostgreSQL", "PostgreSQL Global Development Group", "Pg", "#336791", "#fff", "Banco relacional open source.", "Banco relacional open source e robusto, com transações ACID, JSONB, índices avançados e extensões. Aguenta de projeto pequeno a sistema crítico."),
+  ext("Bancos de dados", "MySQL", "Oracle", "My", "#00758f", "#f29111", "Banco relacional popular na web.", "Um dos bancos relacionais mais usados na web, simples de operar e rápido na leitura. É a base do WordPress e de muitos e-commerces."),
+  ext("Bancos de dados", "MongoDB", "MongoDB Inc.", "Mg", "#023430", "#00ed64", "Banco de documentos.", "Banco NoSQL orientado a documentos JSON, com schema flexível. Combina com dados cuja estrutura muda com frequência."),
+  ext("Bancos de dados", "Supabase", "Supabase", "Sb", "#1c1c1c", "#3ecf8e", "Postgres com back-end pronto.", "Plataforma open source sobre o PostgreSQL, com autenticação, storage, API automática e realtime prontos para usar."),
+  ext("Bancos de dados", "Firebase", "Google", "Fb", "#1a2b34", "#ffca28", "Plataforma de apps do Google.", "Plataforma do Google com banco em tempo real, autenticação, hospedagem e funções serverless, tudo gerenciado."),
 
-  ext("Segurança", "JWT e RBAC", "IETF", "JWT", "#000", "#d63aff", "Autenticação e permissões.", "Refresh token com rotação, senhas com bcrypt e permissão por rota e por perfil, como na CUBE."),
-  ext("Segurança", "Multitenancy", "Arquitetura", "MT", "#0a5c91", "#fff", "Vários clientes, dados isolados.", "No SafetyKeeper cada empresa enxerga só os próprios dados."),
-  ext("Segurança", "Cibersegurança", "Segurança", "CS", "#7f0000", "#fff", "Proteção de sistemas e dados.", "Comecei no time de Cibersegurança do Grupo EMS e levo esse cuidado para o desenho dos sistemas."),
+  ext("Segurança", "JWT e RBAC", "IETF", "JWT", "#000", "#d63aff", "Autenticação e permissões.", "JWT é um token assinado que carrega a identidade do usuário sem guardar sessão no servidor. RBAC controla o acesso por perfil, definindo o que cada papel pode fazer."),
+  ext("Segurança", "Multitenancy", "Arquitetura", "MT", "#0a5c91", "#fff", "Vários clientes, dados isolados.", "Arquitetura em que uma única aplicação atende vários clientes, com os dados de cada um isolados. Reduz custo e facilita manter tudo atualizado."),
+  ext("Segurança", "Cibersegurança", "Segurança", "CS", "#7f0000", "#fff", "Proteção de sistemas e dados.", "Prática de proteger sistemas, redes e dados contra acesso indevido e ataques, com autenticação, criptografia, validação de entrada e monitoramento."),
 
-  ext("DevOps e infraestrutura", "Linux e Bash", "Linux Foundation", "$_", "#333", "#fcc624", "O sistema dos servidores.", "Administro minhas VPS e as rotinas de backup."),
-  ext("DevOps e infraestrutura", "Docker", "Docker Inc.", "Dk", "#1d63ed", "#fff", "Containers.", "Tudo que eu subo em VPS roda em Docker."),
-  ext("DevOps e infraestrutura", "Docker Compose", "Docker Inc.", "DC", "#1d63ed", "#fff", "Vários containers em um arquivo.", "Sobe API, banco e fila juntos."),
-  ext("DevOps e infraestrutura", "Nginx", "F5", "Nx", "#009639", "#fff", "Servidor web e proxy reverso.", "Na frente das APIs em produção, com SSL."),
-  ext("DevOps e infraestrutura", "VPS", "Servidor", "VPS", "#333", "#fff", "Servidor virtual privado.", "Mantenho minha própria infraestrutura, da Freecook aos projetos de clientes."),
-  ext("DevOps e infraestrutura", "Cloudflare", "Cloudflare", "CF", "#f38020", "#fff", "DNS, proxy e proteção.", "Domínios e proteção dos sistemas da Freecook."),
-  ext("DevOps e infraestrutura", "PM2", "Keymetrics", "PM2", "#2b037a", "#fff", "Gerenciador de processos Node.", "Node em cluster mode na plataforma da CUBE, usando todos os núcleos do servidor."),
-  ext("DevOps e infraestrutura", "Amazon S3", "Amazon Web Services", "S3", "#232f3e", "#e05243", "Armazenamento de arquivos na nuvem.", "Arquivos com presigned URLs na Freecook."),
-  ext("DevOps e infraestrutura", "CI/CD", "Prática", "CI", "#2088ff", "#fff", "Integração e entrega contínuas.", "Build e deploy automatizados na Freecook e pipelines das automações no Grupo EMS."),
-  ext("DevOps e infraestrutura", "Vercel", "Vercel", "V", "#000", "#fff", "Deploy de front-end.", "Landing page da Raquel Ribeiro, com preview a cada pull request. Este portfólio também está na Vercel."),
+  ext("DevOps e infraestrutura", "Linux e Bash", "Linux Foundation", "$_", "#333", "#fcc624", "O sistema dos servidores.", "O sistema operacional da maioria dos servidores do mundo. Com Bash, deploy, backup e manutenção viram scripts automáticos."),
+  ext("DevOps e infraestrutura", "Docker", "Docker Inc.", "Dk", "#1d63ed", "#fff", "Containers.", "Empacota a aplicação com tudo de que ela precisa em um container, que roda igual na máquina do desenvolvedor e no servidor."),
+  ext("DevOps e infraestrutura", "Docker Compose", "Docker Inc.", "DC", "#1d63ed", "#fff", "Vários containers em um arquivo.", "Descreve vários containers em um único arquivo YAML, como API, banco e fila, e sobe tudo junto com um comando."),
+  ext("DevOps e infraestrutura", "Nginx", "F5", "Nx", "#009639", "#fff", "Servidor web e proxy reverso.", "Servidor web e proxy reverso de alta performance. Serve arquivos estáticos, cuida do SSL e distribui as requisições entre as aplicações."),
+  ext("DevOps e infraestrutura", "VPS", "Servidor", "VPS", "#333", "#fff", "Servidor virtual privado.", "Servidor virtual privado, com recursos dedicados e acesso root. Dá mais controle e custa menos que muitas plataformas gerenciadas."),
+  ext("DevOps e infraestrutura", "Cloudflare", "Cloudflare", "CF", "#f38020", "#fff", "DNS, proxy e proteção.", "Rede global que fica na frente do site, com DNS, CDN, SSL e proteção contra DDoS. Deixa o site mais rápido e mais seguro."),
+  ext("DevOps e infraestrutura", "Amazon S3", "Amazon Web Services", "S3", "#232f3e", "#e05243", "Armazenamento de arquivos na nuvem.", "Armazenamento de objetos da AWS, durável e escalável. Com presigned URLs, upload e download vão direto ao S3, sem passar pela API."),
+  ext("DevOps e infraestrutura", "CI/CD", "Prática", "CI", "#2088ff", "#fff", "Integração e entrega contínuas.", "Integração e entrega contínuas: cada push dispara build, testes e deploy automáticos. Menos erro manual e entregas mais frequentes."),
+  ext("DevOps e infraestrutura", "Vercel", "Vercel", "V", "#000", "#fff", "Deploy de front-end.", "Plataforma de deploy para front-end e Next.js, com CDN global, HTTPS automático e preview a cada pull request."),
 
-  ext("Integrações", "Integração de sistemas", "Arquitetura", "Int", "#0a5c91", "#fff", "Sistemas conversando entre si.", "ERP, e-commerce, CRM e logística integrados, sem ninguém copiando dado de um lugar para o outro."),
-  ext("Integrações", "ERPs", "Bling, OMIE, ERPFLEX e TOTVS", "ERP", "#0a5c91", "#fff", "Sistemas de gestão.", "Já integrei Bling, OMIE, ERPFLEX e Datasul/TOTVS, inclusive migrando do ERPFLEX para o OMIE sem parar as vendas."),
-  ext("Integrações", "RD Station", "RD Station", "RD", "#19c4b4", "#fff", "CRM e marketing.", "Fluxos automáticos entre CRM e ERP com n8n, na Freecook."),
-  ext("Integrações", "WooCommerce", "Automattic", "Wc", "#7f54b3", "#fff", "E-commerce no WordPress.", "Manutenção do e-commerce legado da Freecook durante a migração."),
-  ext("Integrações", "Frenet", "Frenet", "Fr", "#ff6b00", "#fff", "Cotação de frete.", "Integração de logística no e-commerce da Freecook."),
-  ext("Integrações", "PayPal", "PayPal", "PP", "#003087", "#fff", "Pagamentos online.", "Pagamento do MundoPet, meu TCC."),
+  ext("Integrações", "Integração de sistemas", "Arquitetura", "Int", "#0a5c91", "#fff", "Sistemas conversando entre si.", "Fazer sistemas diferentes trocarem dados sozinhos, por APIs, webhooks ou filas. Acaba com o retrabalho de copiar informação de um lugar para o outro."),
+  ext("Integrações", "ERPs", "Bling, OMIE, ERPFLEX e TOTVS", "ERP", "#0a5c91", "#fff", "Sistemas de gestão.", "Sistemas de gestão que concentram estoque, vendas, financeiro e fiscal. Integrar o ERP com a loja e o CRM mantém os números iguais em todo lugar."),
+  ext("Integrações", "RD Station", "RD Station", "RD", "#19c4b4", "#fff", "CRM e marketing.", "Plataforma brasileira de CRM e automação de marketing, para gerenciar leads, funis de venda e campanhas de e-mail."),
+  ext("Integrações", "WooCommerce", "Automattic", "Wc", "#7f54b3", "#fff", "E-commerce no WordPress.", "Plugin que transforma o WordPress em loja virtual, com catálogo, carrinho, pagamentos e uma API REST para integrações."),
+  ext("Integrações", "Frenet", "Frenet", "Fr", "#ff6b00", "#fff", "Cotação de frete.", "Plataforma de gestão de frete que cota várias transportadoras ao mesmo tempo e devolve preço e prazo para o checkout."),
+  ext("Integrações", "Stripe", "Stripe", "S", "#635bff", "#fff", "Infraestrutura de pagamentos.", "Plataforma de pagamentos com APIs bem documentadas para checkout, assinaturas e cobrança recorrente, com webhooks para acompanhar cada transação."),
+  ext("Integrações", "PayPal", "PayPal", "PP", "#003087", "#fff", "Pagamentos online.", "Carteira digital e gateway de pagamento aceito no mundo todo, com checkout próprio e proteção ao comprador."),
 
-  ext("Automação e IA", "n8n", "n8n GmbH", "n8n", "#ea4b71", "#fff", "Automação de workflows.", "Na Freecook ligo ERP, CRM e sistemas internos com n8n."),
-  ext("Automação e IA", "Apify", "Apify", "Ap", "#0a2540", "#97d700", "Plataforma de coleta de dados.", "Coleta de dados públicos na plataforma da CUBE."),
-  ext("Automação e IA", "Google Gemini", "Google", "Gm", "#1a73e8", "#fff", "IA generativa do Google.", "Análise de sentimento na CUBE e alguns projetos meus no GitHub."),
-  ext("Automação e IA", "Streamlit", "Snowflake", "St", "#ff4b4b", "#fff", "Apps de dados em Python.", "Aplicações internas no Grupo EMS e a interface do Cyberbot."),
+  ext("Automação e IA", "n8n", "n8n GmbH", "n8n", "#ea4b71", "#fff", "Automação de workflows.", "Ferramenta open source de automação de workflows, com editor visual e centenas de integrações. Pode rodar no próprio servidor e aceita código quando precisa."),
+  ext("Automação e IA", "Apify", "Apify", "Ap", "#0a2540", "#97d700", "Plataforma de coleta de dados.", "Plataforma para coletar dados da web em escala, com scrapers prontos (actors), agendamento e entrega dos dados por API."),
+  ext("Automação e IA", "Google Gemini", "Google", "Gm", "#1a73e8", "#fff", "IA generativa do Google.", "Família de modelos de IA generativa do Google, que entende texto, imagem e código. Pela API, resume, classifica e analisa sentimento."),
+  ext("Automação e IA", "Streamlit", "Snowflake", "St", "#ff4b4b", "#fff", "Apps de dados em Python.", "Framework Python que transforma scripts em aplicações web interativas, sem escrever HTML nem JavaScript. Ótimo para painéis e ferramentas internas."),
 
-  ext("Práticas", "Clean Architecture", "Robert C. Martin", "CA", "#1a1a1a", "#fff", "Regra de negócio independente do framework.", "Aplicada nos 23 projetos da CroSoften."),
-  ext("Práticas", "Arquitetura MVC", "Padrão", "MVC", "#1a1a1a", "#ffca28", "Model, View e Controller.", "Tema da SGI e APIs em camadas."),
-  ext("Práticas", "Scrum", "Scrum.org", "Sc", "#009fda", "#fff", "Metodologia ágil.", "Sprints e entregas incrementais na CroSoften."),
-  ext("Práticas", "Kanban", "Prática", "Kb", "#0079bf", "#fff", "Fluxo visual de tarefas.", "Acompanhamento das demandas simultâneas na CroSoften."),
+  ext("Práticas", "Clean Architecture", "Robert C. Martin", "CA", "#1a1a1a", "#fff", "Regra de negócio independente do framework.", "Organiza o sistema em camadas, com a regra de negócio no centro, sem depender de framework, banco ou interface. Fica mais fácil testar e trocar peças."),
+  ext("Práticas", "Arquitetura MVC", "Padrão", "MVC", "#1a1a1a", "#ffca28", "Model, View e Controller.", "Padrão que separa os dados (Model), a interface (View) e o fluxo (Controller), para cada parte mudar sem quebrar as outras."),
+  ext("Práticas", "Scrum", "Scrum.org", "Sc", "#009fda", "#fff", "Metodologia ágil.", "Framework ágil com sprints curtas, papéis definidos e cerimônias como daily, review e retrospectiva. Entrega valor em ciclos e corrige o rumo rápido."),
+  ext("Práticas", "Kanban", "Prática", "Kb", "#0079bf", "#fff", "Fluxo visual de tarefas.", "Método visual de gestão do trabalho, com colunas de status e limite de tarefas em andamento. Deixa os gargalos à vista."),
 
-  ext("Ferramentas", "Git", "Git", "Git", "#f05033", "#fff", "Controle de versão.", "Commit pequeno e mensagem que explica o porquê."),
-  ext("Ferramentas", "GitHub", "GitHub", "GH", "#181717", "#fff", "Repositórios e colaboração.", "Fluxo de pull request. É onde ficam meus repositórios públicos."),
-  ext("Ferramentas", "Postman", "Postman", "Pm", "#ff6c37", "#fff", "Teste de APIs.", "Coleção para cada API que eu construo."),
-  ext("Ferramentas", "Figma", "Figma", "Fg", "#1e1e1e", "#a259ff", "Design de interfaces.", "Na CroSoften construí telas a partir dos protótipos do time de design."),
-  ext("Ferramentas", "WordPress", "WordPress Foundation", "WP", "#21759b", "#fff", "CMS.", "Tema próprio em PHP, como o da SGI, e a migração para stack própria na Freecook."),
+  ext("Ferramentas", "Git", "Git", "Git", "#f05033", "#fff", "Controle de versão.", "Sistema de controle de versão distribuído. Guarda o histórico de cada mudança e permite trabalhar em branches sem atrapalhar ninguém."),
+  ext("Ferramentas", "GitHub", "GitHub", "GH", "#181717", "#fff", "Repositórios e colaboração.", "Plataforma de hospedagem de código sobre o Git, com pull requests, code review, issues e GitHub Actions para CI/CD."),
+  ext("Ferramentas", "Postman", "Postman", "Pm", "#ff6c37", "#fff", "Teste de APIs.", "Ferramenta para testar e documentar APIs, com coleções de requisições, variáveis de ambiente e testes automatizados."),
+  ext("Ferramentas", "Figma", "Figma", "Fg", "#1e1e1e", "#a259ff", "Design de interfaces.", "Ferramenta de design de interfaces no navegador, com protótipos interativos e colaboração em tempo real entre design e desenvolvimento."),
+  ext("Ferramentas", "WordPress", "WordPress Foundation", "WP", "#21759b", "#fff", "CMS.", "O CMS de boa parte dos sites da internet. Painel simples para quem edita o conteúdo, e temas e plugins em PHP para personalizar."),
 
-  ext("Idiomas", "Inglês", "Mackenzie", "EN", "#1565c0", "#fff", "Nível avançado.", "Bolsista integral no Programa Cidadão Pró-Mundo, no Mackenzie, por parceria da Microsoft com o SENAI."),
+  ext("Idiomas", "Inglês", "Mackenzie", "EN", "#1565c0", "#fff", "Nível avançado.", "Nível avançado, com leitura fluente de documentação técnica e conversação. Bolsista integral no Programa Cidadão Pró-Mundo, no Mackenzie."),
 ];
 
 export const TERMINAL: Record<string, string> = {
@@ -889,8 +887,7 @@ DBS System Consultoria   Full Stack       set. de 2025 a dez. de 2025
 Grupo EMS                Aprendiz em TI   jan. de 2025 a set. de 2025
 
 Para ver mais, digite open experiencia.md`,
-  projetos: `CoJurOS        comunicação jurídica, em desenvolvimento
-SafetyKeeper   gestão de SST multitenant (NestJS, Next.js, PostgreSQL)
+  projetos: `SafetyKeeper   gestão de SST multitenant (NestJS, Next.js, PostgreSQL)
 CUBE           análise política com IA (React, Node.js, PostgreSQL, Gemini)
 Advocacia      landing page com Lighthouse acima de 95 (React, Vite)
 SGI            site em WordPress com tema próprio (PHP, MySQL)
@@ -916,10 +913,10 @@ back-end     Node.js, NestJS, Express, APIs REST, Prisma, TypeORM, Zod,
 front-end    Next.js, React, Angular, Redux, Vite, Tailwind CSS
 bancos       PostgreSQL, MySQL, MongoDB, Supabase, Firebase
 segurança    JWT, RBAC, multitenancy, bcrypt
-infra        Linux, Docker, Docker Compose, Nginx, VPS, Cloudflare, PM2,
+infra        Linux, Docker, Docker Compose, Nginx, VPS, Cloudflare,
              AWS S3, CI/CD, Vercel
 integrações  OMIE, ERPFLEX, Datasul/TOTVS, Bling, RD Station, WooCommerce,
-             Frenet, pagamentos
+             Frenet, Stripe, PayPal
 automação    n8n, Apify, Google Gemini, Streamlit
 práticas     Clean Architecture, MVC, Scrum, Kanban
 ferramentas  Git, GitHub, Postman, Figma, WordPress

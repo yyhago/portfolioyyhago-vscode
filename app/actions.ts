@@ -56,7 +56,7 @@ export async function sendQuote(_: QuoteState, form: FormData): Promise<QuoteSta
         from: process.env.CONTACT_FROM ?? "Portfólio <onboarding@resend.dev>",
         to: [process.env.CONTACT_TO ?? "yhago.felipe.teles@gmail.com"],
         reply_to: email,
-        subject: `Pedido de orçamento, ${name}${company ? `, ${company}` : ""}`,
+        subject: `${/vaga|job/i.test(kind) ? "Oportunidade de trabalho" : "Pedido de orçamento"}, ${name}${company ? `, ${company}` : ""}`,
         text: body,
       }),
     });
