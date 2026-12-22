@@ -1,5 +1,7 @@
 # Portfólio, Yhago Felipe
 
+[![CI](https://github.com/yyhago/portfolioyyhago-vscode/actions/workflows/ci.yml/badge.svg)](https://github.com/yyhago/portfolioyyhago-vscode/actions/workflows/ci.yml)
+
 Meu portfólio interativo: um Windows XP no navegador, com um VS Code funcionando dentro. Cada arquivo do editor conta uma parte do meu trabalho, com experiência, projetos, habilidades, formação, serviços e currículo, em português e em inglês.
 
 **No ar:** [portfoliodev-yhagofelipe.vercel.app](https://portfoliodev-yhagofelipe.vercel.app/)
@@ -44,3 +46,4 @@ Abra [http://localhost:3000](http://localhost:3000). Para o formulário e os dad
 - `app/actions.ts`: envio do formulário de orçamento
 - `public/cv/` e `public/projetos/`: currículos em PDF e prints dos projetos
 - `scripts/`: checagens que rodam com `node scripts/check-live.ts`, `check-grid.ts` e `check-highlight.ts`
+- `.github/workflows/ci.yml`: a cada push na `main`, roda lint, checagens e build
