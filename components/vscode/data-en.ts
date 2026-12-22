@@ -214,7 +214,7 @@ Here's a selection of the projects I've delivered, from political intelligence t
 
 **Result.** The spreadsheets were replaced by a single system, with data isolated per client, a full change history and a base ready for new clients without reworking the architecture.
 
-The system is internal and sits behind a login. [:link-external: JCFireWall website](https://jcfirewall.com.br)
+> :lock: **Private company project.** SafetyKeeper is in production and used every day at JCFireWall, but its internal screens hold their clients' data, so by contract I can't publish what's inside the system. That's why only the login screen shows here. [:link-external: JCFireWall website](https://jcfirewall.com.br)
 
 {{prints:safetykeeper|SafetyKeeper, system screens}}
 {{prints:clientejcfirewall|JCFireWall website, SafetyKeeper client}}
@@ -240,7 +240,7 @@ The system is internal and sits behind a login. [:link-external: JCFireWall webs
 
 **Result.** A platform that monitors political mentions in real time, classifies sentiment with AI and delivers dashboards ready for election peaks, with separate access for the team and clients.
 
-The platform is private, by contract. [:link-external: CUBE website](https://cubeinteligencia.com.br)
+> :lock: **Private company project.** The CUBE platform is in production, but its dashboards show the company's data and clients, so by contract I can't publish what's inside the system. That's why only the login screen shows here. [:link-external: CUBE website](https://cubeinteligencia.com.br)
 
 {{prints:cube|CUBE, platform screens}}
 {{prints:clientecube|CUBE Inteligência website, platform client}}

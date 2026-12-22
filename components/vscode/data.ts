@@ -247,7 +247,7 @@ Aqui está uma seleção dos projetos que entreguei, de inteligência política 
 
 **Resultado.** As planilhas foram substituídas por um sistema único, com dados isolados por cliente, histórico completo de alterações e uma base pronta para receber novos clientes sem retrabalho de arquitetura.
 
-O sistema é interno e fica atrás de login. [:link-external: Site da JCFireWall](https://jcfirewall.com.br)
+> :lock: **Projeto de empresa privada.** O SafetyKeeper está em produção e é usado no dia a dia da JCFireWall, mas as telas internas têm dados dos clientes dela, então, por contrato, não posso publicar o sistema por dentro. Por isso aqui só aparece a tela de entrada. [:link-external: Site da JCFireWall](https://jcfirewall.com.br)
 
 {{prints:safetykeeper|SafetyKeeper, telas do sistema}}
 {{prints:clientejcfirewall|Site da JCFireWall, cliente do SafetyKeeper}}
@@ -273,7 +273,7 @@ O sistema é interno e fica atrás de login. [:link-external: Site da JCFireWall
 
 **Resultado.** Uma plataforma que monitora menções políticas em tempo real, classifica o sentimento com IA e entrega painéis preparados para o pico eleitoral, com acesso separado entre a equipe e os clientes.
 
-A plataforma é privada, por contrato. [:link-external: Site da CUBE](https://cubeinteligencia.com.br)
+> :lock: **Projeto de empresa privada.** A plataforma da CUBE está em produção, mas os painéis mostram dados e clientes da empresa, então, por contrato, não posso publicar o sistema por dentro. Por isso aqui só aparece a tela de entrada. [:link-external: Site da CUBE](https://cubeinteligencia.com.br)
 
 {{prints:cube|CUBE, telas da plataforma}}
 {{prints:clientecube|Site da CUBE Inteligência, cliente da plataforma}}

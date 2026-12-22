@@ -66,7 +66,7 @@ export function Icon({ name }: { name: string }) {
   return <i className={`codicon codicon-${name}`} />;
 }
 
-const KEEP_ICONS = new Set(["link-external", "github", "linkedin", "instagram", "mail"]);
+const KEEP_ICONS = new Set(["link-external", "github", "linkedin", "instagram", "mail", "lock"]);
 
 type Ctx = { open: (path: string) => void; isFile: (path: string) => boolean; L: (pt: string, en: string) => string };
 
