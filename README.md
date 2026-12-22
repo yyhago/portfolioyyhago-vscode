@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfólio, Yhago Felipe
 
-## Getting Started 
+Meu portfólio interativo: um Windows XP no navegador, com um VS Code funcionando dentro. Cada arquivo do editor conta uma parte do meu trabalho, com experiência, projetos, habilidades, formação, serviços e currículo, em português e em inglês.
 
-First, run the development server:
+**No ar:** [portfoliodev-yhagofelipe.vercel.app](https://portfoliodev-yhagofelipe.vercel.app/)
+
+## O que tem dentro
+
+- Área de trabalho do Windows XP com ícones arrastáveis, menu iniciar e troca de idioma.
+- VS Code no navegador com explorador de arquivos, abas, busca (Ctrl + P), paleta de comandos (Ctrl + Shift + P) e aba de extensões com as tecnologias que eu uso.
+- Terminal interativo: digite `help` para ver os comandos.
+- Repositórios e contribuições lidos ao vivo do GitHub.
+- Currículo em PDF, em português e em inglês, para abrir no editor ou baixar.
+- Formulário de orçamento que chega direto no meu e-mail, com limite de envios por IP.
+- Versão completa em inglês e guia para quem entra pela primeira vez.
+
+## Stack
+
+Next.js 16, React 19, TypeScript e Tailwind CSS 4, com deploy na Vercel.
+
+## Rodando localmente
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000). Para o formulário e os dados do GitHub funcionarem por completo, crie um `.env.local` com as variáveis abaixo, todas opcionais:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Variável | Para que serve |
+|:--|:--|
+| `RESEND_API_KEY` | envio do formulário de orçamento por e-mail |
+| `CONTACT_TO` / `CONTACT_FROM` | destinatário e remetente do e-mail |
+| `GITHUB_TOKEN` | aumenta o limite de chamadas à API do GitHub |
+| `NEXT_PUBLIC_SITE_URL` | endereço público do site, usado no SEO |
+| `NEXT_PUBLIC_WHATSAPP` | número para o botão de WhatsApp do formulário |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Estrutura
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `components/vscode/data.ts` e `data-en.ts`: os textos do portfólio, em português e em inglês
+- `components/vscode/live.ts`: monta os arquivos com os dados do GitHub, os currículos e as imagens
+- `components/vscode/`: editor, terminal, barra lateral e guia
+- `lib/github.ts`: leitura dos repositórios e das contribuições
+- `app/actions.ts`: envio do formulário de orçamento
+- `public/cv/` e `public/projetos/`: currículos em PDF e prints dos projetos
+- `scripts/`: checagens que rodam com `node scripts/check-live.ts`, `check-grid.ts` e `check-highlight.ts`
