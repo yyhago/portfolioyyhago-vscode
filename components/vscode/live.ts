@@ -1,6 +1,6 @@
 import { dateLocale, localePath, pick, type Locale } from "../i18n";
 import { files as base, GITHUB, type VFile } from "./data";
-import { EN_DOCS } from "./data-en";
+import { EN_DOCS, extensionsFor } from "./data-en";
 import { PUBLICADOS } from "./depoimentos";
 
 export type Repo = {
@@ -168,6 +168,22 @@ function prints(content: string, images: string[]) {
   });
 }
 
+const CAT_ICON: Record<string, string> = {
+  Linguagens: "code", "Back-end": "server-process", "Front-end": "browser", "Bancos de dados": "database", Segurança: "shield",
+  "DevOps e infraestrutura": "cloud", Integrações: "plug", "Automação e IA": "robot", Práticas: "checklist", Ferramentas: "wrench", Idiomas: "globe",
+};
+
+// A página de habilidades sai da lista de extensões, para as duas nunca ficarem diferentes.
+function habilidades(locale: Locale) {
+  const pt = extensionsFor("pt");
+  const groups = new Map<string, string[]>();
+  extensionsFor(locale).forEach((e, i) => {
+    const title = `:${CAT_ICON[pt[i].cat] ?? "tools"}: ${e.cat}`;
+    groups.set(title, [...(groups.get(title) ?? []), `\`${e.name}\``]);
+  });
+  return [...groups].map(([title, chips]) => `## ${title}\n\n${chips.join(" ")}`).join("\n\n");
+}
+
 export function buildFiles(gh: GitHubData | null, cvs: Cv[], images: string[] = [], locale: Locale = "pt"): VFile[] {
   const L = pick(locale);
   const cv = localePath("curriculo.md", locale);
@@ -180,14 +196,15 @@ export function buildFiles(gh: GitHubData | null, cvs: Cv[], images: string[] = 
     let content = prints(source, images)
       .replaceAll("{{cv-link}}", cvLink)
       .replaceAll("{{cv-frase}}", cvFrase)
-      .replace(/\{\{depoimentos\}\}\n?/g, depoimentos(locale));
+      .replace(/\{\{depoimentos\}\}\n?/g, depoimentos(locale))
+      .replace("{{habilidades}}", () => habilidades(locale));
     if (f.path === `${DOCS}sobre-mim.md`) {
       const n = gh
         ? L(
             `**${gh.publicRepos} repositórios públicos** e **${gh.contributions?.total ?? "várias"} contribuições** no último ano no GitHub`,
             `**${gh.publicRepos} public repositories** and **${gh.contributions?.total ?? "many"} contributions** in the last year on GitHub`,
           )
-        : L("**14 repositórios públicos** no GitHub", "**14 public repositories** on GitHub");
+        : L("Projetos pessoais e de estudo no GitHub", "Personal and study projects on GitHub");
       content = content.replace("{{github}}", n);
     }
     if (f.path === `${DOCS}repositorios.md` && gh) content = repositorios(gh, locale);

@@ -421,9 +421,9 @@ Me conta o que você precisa aqui embaixo. A mensagem chega direto no meu e-mail
     path: "docs/habilidades.md",
     content: `# :tools: Habilidades
 
-Esta página está em obras. As habilidades estão na academia, malhando para voltar mais fortes.
+As tecnologias e práticas do meu dia a dia, separadas por área. Na aba [Extensões](extensoes), aqui do lado, cada uma tem uma página explicando o que é.
 
-Quer ver tudo o que eu já trabalhei? É só abrir a aba [Extensões](extensoes), aqui do lado. Cada tecnologia tem uma página contando onde e como eu usei.
+{{habilidades}}
 `,
   },
   {
@@ -777,6 +777,7 @@ export const SKILL_LOGOS: Record<string, string> = {
   "Linguagens de programação": "langs", "Sistemas operacionais": "os", "Comunicação oral em inglês": "speaking",
   "Compreensão auditiva (Listening)": "listening", "Escrita e leitura em inglês": "reading", "Docker Compose": "docker", "Git and GitHub": "git",
   "Google Cloud": "gcp", "Linux and Bash": "linux", "Redis and BullMQ": "redis", "HTML5, CSS3 and Sass": "html",
+  "Levantamento de requisitos": "requirements", "Requirements gathering": "requirements",
   "JWT e RBAC": "jwt", "JWT and RBAC": "jwt", "Clean Architecture": "architecture", "MVC architecture": "mvc", Cybersecurity: "cyber",
 };
 
@@ -824,6 +825,7 @@ export const extensions: Ext[] = [
   ext("Front-end", "Redux", "Redux Team", "Rx", "#764abc", "#fff", "Gerenciamento de estado.", "Guarda o estado global da aplicação em um store único e previsível, que só muda por actions. Facilita descobrir o que mudou e por quê."),
   ext("Front-end", "Vite", "VoidZero", "Vi", "#646cff", "#fff", "Build rápido para o front-end.", "Ferramenta de build e servidor de desenvolvimento com hot reload quase instantâneo. Usa ES modules nativos no desenvolvimento e Rollup no build."),
   ext("Front-end", "Tailwind CSS", "Tailwind Labs", "Tw", "#0b1120", "#38bdf8", "CSS utilitário.", "Framework de CSS utilitário, em que o estilo vai direto nas classes do HTML. Evita CSS esquecido e mantém o design consistente."),
+  ext("Front-end", "Sass", "Sass Team", "Sa", "#cc6699", "#fff", "CSS com variáveis e aninhamento.", "Pré-processador de CSS com variáveis, aninhamento e mixins. Mantém folhas de estilo grandes organizadas e fáceis de manter."),
 
   ext("Bancos de dados", "PostgreSQL", "PostgreSQL Global Development Group", "Pg", "#336791", "#fff", "Banco relacional open source.", "Banco relacional open source e robusto, com transações ACID, JSONB, índices avançados e extensões. Aguenta de projeto pequeno a sistema crítico."),
   ext("Bancos de dados", "MySQL", "Oracle", "My", "#00758f", "#f29111", "Banco relacional popular na web.", "Um dos bancos relacionais mais usados na web, simples de operar e rápido na leitura. É a base do WordPress e de muitos e-commerces."),
@@ -839,6 +841,7 @@ export const extensions: Ext[] = [
   ext("DevOps e infraestrutura", "Docker", "Docker Inc.", "Dk", "#1d63ed", "#fff", "Containers.", "Empacota a aplicação com tudo de que ela precisa em um container, que roda igual na máquina do desenvolvedor e no servidor."),
   ext("DevOps e infraestrutura", "Docker Compose", "Docker Inc.", "DC", "#1d63ed", "#fff", "Vários containers em um arquivo.", "Descreve vários containers em um único arquivo YAML, como API, banco e fila, e sobe tudo junto com um comando."),
   ext("DevOps e infraestrutura", "Nginx", "F5", "Nx", "#009639", "#fff", "Servidor web e proxy reverso.", "Servidor web e proxy reverso de alta performance. Serve arquivos estáticos, cuida do SSL e distribui as requisições entre as aplicações."),
+  ext("DevOps e infraestrutura", "PM2", "Keymetrics", "PM2", "#2b037a", "#fff", "Gerenciador de processos Node.js.", "Mantém aplicações Node.js no ar em produção, reinicia quando caem e roda em cluster mode para usar todos os núcleos do servidor."),
   ext("DevOps e infraestrutura", "VPS", "Servidor", "VPS", "#333", "#fff", "Servidor virtual privado.", "Servidor virtual privado, com recursos dedicados e acesso root. Dá mais controle e custa menos que muitas plataformas gerenciadas."),
   ext("DevOps e infraestrutura", "Cloudflare", "Cloudflare", "CF", "#f38020", "#fff", "DNS, proxy e proteção.", "Rede global que fica na frente do site, com DNS, CDN, SSL e proteção contra DDoS. Deixa o site mais rápido e mais seguro."),
   ext("DevOps e infraestrutura", "Amazon S3", "Amazon Web Services", "S3", "#232f3e", "#e05243", "Armazenamento de arquivos na nuvem.", "Armazenamento de objetos da AWS, durável e escalável. Com presigned URLs, upload e download vão direto ao S3, sem passar pela API."),
@@ -856,10 +859,13 @@ export const extensions: Ext[] = [
   ext("Automação e IA", "n8n", "n8n GmbH", "n8n", "#ea4b71", "#fff", "Automação de workflows.", "Ferramenta open source de automação de workflows, com editor visual e centenas de integrações. Pode rodar no próprio servidor e aceita código quando precisa."),
   ext("Automação e IA", "Apify", "Apify", "Ap", "#0a2540", "#97d700", "Plataforma de coleta de dados.", "Plataforma para coletar dados da web em escala, com scrapers prontos (actors), agendamento e entrega dos dados por API."),
   ext("Automação e IA", "Google Gemini", "Google", "Gm", "#1a73e8", "#fff", "IA generativa do Google.", "Família de modelos de IA generativa do Google, que entende texto, imagem e código. Pela API, resume, classifica e analisa sentimento."),
+  ext("Automação e IA", "LLMs", "IA generativa", "LLM", "#10a37f", "#fff", "Modelos de linguagem.", "Modelos de IA generativa que entendem e produzem texto. Pela API, resumem, classificam, analisam sentimento e automatizam tarefas com texto."),
   ext("Automação e IA", "Streamlit", "Snowflake", "St", "#ff4b4b", "#fff", "Apps de dados em Python.", "Framework Python que transforma scripts em aplicações web interativas, sem escrever HTML nem JavaScript. Ótimo para painéis e ferramentas internas."),
 
   ext("Práticas", "Clean Architecture", "Robert C. Martin", "CA", "#1a1a1a", "#fff", "Regra de negócio independente do framework.", "Organiza o sistema em camadas, com a regra de negócio no centro, sem depender de framework, banco ou interface. Fica mais fácil testar e trocar peças."),
   ext("Práticas", "Arquitetura MVC", "Padrão", "MVC", "#1a1a1a", "#ffca28", "Model, View e Controller.", "Padrão que separa os dados (Model), a interface (View) e o fluxo (Controller), para cada parte mudar sem quebrar as outras."),
+  ext("Práticas", "Levantamento de requisitos", "Prática", "Req", "#1a1a1a", "#fff", "Entender o problema antes do código.", "Conversar com quem vai usar o sistema para entender o problema, as regras do negócio e o que precisa ser entregue antes de desenhar a solução."),
+  ext("Práticas", "Migração de legado", "Prática", "Leg", "#1a1a1a", "#fff", "Trocar o sistema antigo sem parar a operação.", "Substituir um sistema antigo por partes, com o legado rodando até o novo assumir, para a empresa continuar vendendo e operando durante a troca."),
   ext("Práticas", "Scrum", "Scrum.org", "Sc", "#009fda", "#fff", "Metodologia ágil.", "Framework ágil com sprints curtas, papéis definidos e cerimônias como daily, review e retrospectiva. Entrega valor em ciclos e corrige o rumo rápido."),
   ext("Práticas", "Kanban", "Prática", "Kb", "#0079bf", "#fff", "Fluxo visual de tarefas.", "Método visual de gestão do trabalho, com colunas de status e limite de tarefas em andamento. Deixa os gargalos à vista."),
 
@@ -910,15 +916,16 @@ Para ver mais, digite open repositorios.md`,
 linguagens   TypeScript, JavaScript, Python, PHP, SQL
 back-end     Node.js, NestJS, Express, APIs REST, Prisma, TypeORM, Zod,
              Swagger, Redis, BullMQ, FastAPI, Flask
-front-end    Next.js, React, Angular, Redux, Vite, Tailwind CSS
+front-end    Next.js, React, Angular, Redux, Vite, Tailwind CSS, Sass
 bancos       PostgreSQL, MySQL, MongoDB, Supabase, Firebase
 segurança    JWT, RBAC, multitenancy, bcrypt
-infra        Linux, Docker, Docker Compose, Nginx, VPS, Cloudflare,
+infra        Linux, Docker, Docker Compose, Nginx, PM2, VPS, Cloudflare,
              AWS S3, CI/CD, Vercel
 integrações  OMIE, ERPFLEX, Datasul/TOTVS, Bling, RD Station, WooCommerce,
              Frenet, Stripe, PayPal
-automação    n8n, Apify, Google Gemini, Streamlit
-práticas     Clean Architecture, MVC, Scrum, Kanban
+automação    n8n, Apify, Google Gemini, LLMs, Streamlit
+práticas     Clean Architecture, MVC, levantamento de requisitos,
+             migração de legado, Scrum, Kanban
 ferramentas  Git, GitHub, Postman, Figma, WordPress
 
 Para ver mais, abra a aba Extensões`,

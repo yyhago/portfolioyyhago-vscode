@@ -383,9 +383,9 @@ Tell me what you need right below. The message goes straight to my inbox and I'l
 
   "docs/habilidades.md": `# :tools: Skills
 
-This page is under construction. My skills are at the gym, working out to come back stronger.
+The technologies and practices I use every day, grouped by area. In the [Extensions](extensoes) tab, right here on the side, each one has a page explaining what it is.
 
-Want to see everything I have already worked with? Just open the [Extensions](extensoes) tab, right here on the side. Each technology has a page about where and how I used it.
+{{habilidades}}
 `,
 
   "docs/formacao.md": `# :mortar-board: Education
@@ -581,6 +581,7 @@ const EXT_EN: Record<string, { desc: string; about: string; name?: string; publi
   redux: { desc: "State management.", about: "Keeps the application's global state in a single, predictable store that only changes through actions. It makes it easy to find out what changed and why." },
   vite: { desc: "Fast front-end builds.", about: "A build tool and dev server with near instant hot reload. It uses native ES modules in development and Rollup for the build." },
   tailwindcss: { desc: "Utility first CSS.", about: "A utility first CSS framework, where styles go straight into the HTML classes. It avoids forgotten CSS and keeps the design consistent." },
+  sass: { desc: "CSS with variables and nesting.", about: "A CSS preprocessor with variables, nesting and mixins. It keeps large stylesheets organized and easy to maintain." },
   postgresql: { desc: "Open source relational database.", about: "A robust open source relational database, with ACID transactions, JSONB, advanced indexes and extensions. It handles anything from small projects to critical systems." },
   mysql: { desc: "Popular relational database on the web.", about: "One of the most used relational databases on the web, simple to run and fast at reads. It's the base of WordPress and of many online stores." },
   mongodb: { desc: "Document database.", about: "A NoSQL database built on JSON documents, with a flexible schema. A good fit for data whose structure changes often." },
@@ -593,6 +594,7 @@ const EXT_EN: Record<string, { desc: string; about: string; name?: string; publi
   docker: { desc: "Containers.", about: "Packages the application with everything it needs in a container, which runs the same on the developer's machine and on the server." },
   dockercompose: { desc: "Several containers in one file.", about: "Describes several containers in a single YAML file, like the API, database and queue, and brings them all up with one command." },
   nginx: { desc: "Web server and reverse proxy.", about: "A high performance web server and reverse proxy. It serves static files, handles SSL and routes requests between applications." },
+  pm2: { desc: "Node.js process manager.", about: "Keeps Node.js applications running in production, restarts them when they crash and runs them in cluster mode to use every core on the server." },
   vps: { desc: "Virtual private server.", about: "A virtual private server, with dedicated resources and root access. More control and a lower cost than many managed platforms." },
   cloudflare: { desc: "DNS, proxy and protection.", about: "A global network that sits in front of the site, with DNS, CDN, SSL and DDoS protection. It makes sites faster and safer." },
   amazons3: { desc: "Cloud file storage.", about: "AWS object storage, durable and scalable. With presigned URLs, uploads and downloads go straight to S3 without passing through the API." },
@@ -608,9 +610,12 @@ const EXT_EN: Record<string, { desc: string; about: string; name?: string; publi
   n8n: { desc: "Workflow automation.", about: "An open source workflow automation tool, with a visual editor and hundreds of integrations. It can run on your own server and takes code when needed." },
   apify: { desc: "Data collection platform.", about: "A platform to collect web data at scale, with ready made scrapers (actors), scheduling and data delivery through an API." },
   googlegemini: { desc: "Google's generative AI.", about: "Google's family of generative AI models, which understand text, images and code. Through the API they summarize, classify and analyze sentiment." },
+  llms: { publisher: "Generative AI", desc: "Language models.", about: "Generative AI models that understand and produce text. Through an API they summarize, classify, analyze sentiment and automate text-heavy tasks." },
   streamlit: { desc: "Data apps in Python.", about: "A Python framework that turns scripts into interactive web apps, without writing HTML or JavaScript. Great for dashboards and internal tools." },
   cleanarchitecture: { desc: "Business rules independent of the framework.", about: "Organizes the system in layers, with the business rules at the center, independent of framework, database or interface. Testing and swapping parts gets easier." },
   arquiteturamvc: { name: "MVC architecture", desc: "Model, View and Controller.", about: "A pattern that separates the data (Model), the interface (View) and the flow (Controller), so each part can change without breaking the others." },
+  levantamentoderequisitos: { name: "Requirements gathering", desc: "Understanding the problem before the code.", about: "Talking to the people who will use the system to understand the problem, the business rules and what needs to be delivered before designing the solution." },
+  migraodelegado: { name: "Legacy migration", desc: "Replacing old systems without stopping the business.", about: "Replacing an old system piece by piece, with the legacy one running until the new one takes over, so the company keeps selling and operating during the switch." },
   scrum: { desc: "Agile methodology.", about: "An agile framework with short sprints, defined roles and ceremonies like the daily, review and retrospective. It delivers value in cycles and corrects course quickly." },
   kanban: { desc: "Visual task flow.", about: "A visual method for managing work, with status columns and a limit on work in progress. It keeps bottlenecks in plain sight." },
   git: { desc: "Version control.", about: "A distributed version control system. It keeps the history of every change and lets you work on branches without getting in anyone's way." },
@@ -666,15 +671,16 @@ To see more, type open repositories.md`,
 languages    TypeScript, JavaScript, Python, PHP, SQL
 back-end     Node.js, NestJS, Express, REST APIs, Prisma, TypeORM, Zod,
              Swagger, Redis, BullMQ, FastAPI, Flask
-front-end    Next.js, React, Angular, Redux, Vite, Tailwind CSS
+front-end    Next.js, React, Angular, Redux, Vite, Tailwind CSS, Sass
 databases    PostgreSQL, MySQL, MongoDB, Supabase, Firebase
 security     JWT, RBAC, multitenancy, bcrypt
-infra        Linux, Docker, Docker Compose, Nginx, VPS, Cloudflare,
+infra        Linux, Docker, Docker Compose, Nginx, PM2, VPS, Cloudflare,
              AWS S3, CI/CD, Vercel
 integrations OMIE, ERPFLEX, Datasul/TOTVS, Bling, RD Station, WooCommerce,
              Frenet, Stripe, PayPal
-automation   n8n, Apify, Google Gemini, Streamlit
-practices    Clean Architecture, MVC, Scrum, Kanban
+automation   n8n, Apify, Google Gemini, LLMs, Streamlit
+practices    Clean Architecture, MVC, requirements gathering,
+             legacy migration, Scrum, Kanban
 tools        Git, GitHub, Postman, Figma, WordPress
 
 To see more, open the Extensions tab`,

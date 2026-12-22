@@ -31,3 +31,7 @@ next-env.d.ts
 
 .vercel
 .env*
+
+# arquivos locais de ferramentas
+CLAUDE.md
+AGENTS.md
