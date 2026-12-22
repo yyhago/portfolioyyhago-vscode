@@ -46,6 +46,17 @@ export default function Editor({ tabs, active, preview, booting, cursor, setCurs
   const { files } = useLive();
   const L = useL();
   const exts = extensionsFor(useLocale().locale);
+  const strip = useRef<HTMLDivElement>(null);
+  // keep the active tab in view: on a phone the strip only fits two tabs
+  useEffect(() => {
+    const s = strip.current;
+    const t = s?.querySelector(".tab.active");
+    if (!s || !t) return;
+    const a = s.getBoundingClientRect();
+    const b = t.getBoundingClientRect();
+    if (b.left < a.left) s.scrollLeft -= a.left - b.left;
+    else if (b.right > a.right) s.scrollLeft += b.right - a.right;
+  }, [active, tabs]);
   if (booting) return null;
   if (!active) return <Watermark />;
   const file = files.find((f) => f.path === active);
@@ -57,7 +68,7 @@ export default function Editor({ tabs, active, preview, booting, cursor, setCurs
   return (
     <div className="editor">
       <div className="tabs">
-        <div className="tabs-scroll">
+        <div className="tabs-scroll" ref={strip}>
           {tabs.map((t) => {
             const info = tabInfo(t, files, exts, L);
             return (

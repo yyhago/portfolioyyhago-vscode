@@ -165,6 +165,8 @@ export default function VSCode(p: Props) {
     });
   const endTour = () => {
     setTourOn(false);
+    // the tour opens the terminal; on a small screen it starts closed, so close it again
+    if (innerWidth <= 700 || innerHeight <= 600) setPanel(false);
     try {
       localStorage.setItem(TOUR_SEEN, "1");
     } catch {}

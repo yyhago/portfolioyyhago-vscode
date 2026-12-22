@@ -509,6 +509,7 @@ body {
 }
 .lb-count {
   color: #888;
+  white-space: nowrap;
 }
 .vsc .lb-btn {
   flex: none;
@@ -533,8 +534,24 @@ body {
   .md-gallery {
     grid-template-columns: 1fr;
   }
+  /* on a phone the side arrows left the zoomed image smaller than the inline one */
+  .md-lightbox {
+    padding: 64px 8px 80px;
+    background: #0c0c0c;
+  }
   .md-lightbox figure {
     max-width: 100%;
+  }
+  .md-lightbox .codicon-chevron-left,
+  .md-lightbox .codicon-chevron-right {
+    position: absolute;
+    bottom: 20px;
+  }
+  .md-lightbox .codicon-chevron-left {
+    left: calc(50% - 52px);
+  }
+  .md-lightbox .codicon-chevron-right {
+    right: calc(50% - 52px);
   }
 }
 .ext-icon img,
@@ -748,7 +765,13 @@ body {
   flex: none;
   display: flex;
   flex-direction: column;
+  overflow-y: auto;
+  scrollbar-width: none;
   background: #333;
+}
+/* on a phone held sideways the icons stacked on top of each other; scroll instead */
+.vsc-activity > * {
+  flex-shrink: 0;
 }
 .vsc .act {
   position: relative;
@@ -1124,6 +1147,24 @@ body {
   flex-direction: column;
   margin-right: 4px;
   padding-bottom: 4px;
+}
+@container (max-width: 700px) {
+  /* side by side, the side bar squeezed the open file to about 80px on a phone */
+  .vsc-side {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 48px;
+    z-index: 6;
+    width: min(300px, calc(100% - 72px)) !important; /* beats the inline width set by dragging */
+    box-shadow: 8px 0 24px rgba(0, 0, 0, 0.5);
+  }
+  .vsc-body > .sash-v {
+    display: none;
+  }
+  .vsc-main {
+    margin-left: 4px;
+  }
 }
 .vsc-editor-box,
 .vsc-panel-box {
@@ -2015,7 +2056,7 @@ body {
 .md-skills .md-chips code:hover {
   transform: translateY(-1px);
 }
-.md-skills h2:first-of-type + .md-chips code {
+.md-skills h2:first-of-type + p + .md-chips code {
   background: rgba(55, 148, 255, 0.14);
   border-color: rgba(55, 148, 255, 0.55);
   color: #fff;
@@ -2025,6 +2066,21 @@ body {
   width: 24px;
   height: 24px;
   margin: 0;
+}
+@container (max-width: 640px) {
+  /* one chip per row made the page about 80 rows long on a phone */
+  .md-skills .md-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .md-skills .md-chips code {
+    padding: 6px 10px;
+  }
+  .md-skills .chip-logo {
+    width: 20px;
+    height: 20px;
+  }
 }
 .md blockquote {
   margin: 0 0 16px;
