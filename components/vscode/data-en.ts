@@ -320,7 +320,9 @@ The final project of my Systems Development technical degree, a complete marketp
 * Nearest pet shops on a map, cart, sign up and payment through **PayPal**.
 * Shared business model, where part of each sale goes to the platform.
 
-[:github: See the code on GitHub](https://github.com/yyhago/pet-marketplace-etec)
+The interface is still live, but the API and database were shut down over time, because I needed those resources for professional projects. That's why pet shops, products and payments no longer load in the published version.
+
+[:link-external: See the interface live](https://tcc-mundo-pet-web.vercel.app/) [:github: See the code on GitHub](https://github.com/yyhago/pet-marketplace-etec)
 
 {{prints:mundopet|MundoPet}}
 `,

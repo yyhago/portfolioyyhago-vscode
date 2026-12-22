@@ -353,7 +353,9 @@ Trabalho de Conclusão do técnico em Desenvolvimento de Sistemas, um marketplac
 * Pet shops mais próximos no mapa, carrinho, cadastro e pagamento pelo **PayPal**.
 * Modelo de negócio compartilhado, em que uma parte de cada venda fica com a plataforma.
 
-[:github: Ver o código no GitHub](https://github.com/yyhago/pet-marketplace-etec)
+A interface continua no ar, mas a API e o banco de dados foram desativados com o tempo, porque precisei usar esses recursos em projetos profissionais. Por isso, petshops, produtos e pagamentos não carregam mais na versão publicada.
+
+[:link-external: Ver a interface no ar](https://tcc-mundo-pet-web.vercel.app/) [:github: Ver o código no GitHub](https://github.com/yyhago/pet-marketplace-etec)
 
 {{prints:mundopet|MundoPet}}
 `,
