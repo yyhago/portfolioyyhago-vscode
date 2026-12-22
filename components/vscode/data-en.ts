@@ -127,7 +127,7 @@ Some of the systems that are live.
 **Back-end Software Developer**, contractor
 *Jan 2026 to Aug 2026, São Paulo, SP, remote*
 
-Contractor, part time. Development and maintenance of scalable RESTful APIs in a corporate environment, serving more than 20 different client projects at the same time.
+Contractor, part time. Development and maintenance of scalable RESTful APIs in a corporate environment, serving 23 different client projects at the same time.
 
 * Architecture and development of APIs with **Node.js, NestJS and TypeScript**, applying **Clean Architecture** to ensure maintainability and scalability in long term projects.
 * Implementation of complex business rules, authentication/authorization and integration with multiple external APIs.

@@ -157,7 +157,7 @@ Alguns dos sistemas que estão no ar.
 **Desenvolvedor de Software Back-end**, PJ
 *jan. de 2026 a ago. de 2026, São Paulo, SP, remoto*
 
-PJ, meio período. Desenvolvimento e manutenção de APIs RESTful escaláveis em ambiente corporativo, atendendo mais de 20 projetos de clientes diferentes simultaneamente.
+PJ, meio período. Desenvolvimento e manutenção de APIs RESTful escaláveis em ambiente corporativo, atendendo 23 projetos de clientes diferentes ao mesmo tempo.
 
 * Arquitetura e desenvolvimento de APIs com **Node.js, NestJS e TypeScript**, aplicando **Clean Architecture** para garantir manutenibilidade e escalabilidade em projetos de longo prazo.
 * Implementação de regras de negócio complexas, autenticação/autorização e integração com múltiplas APIs externas.
