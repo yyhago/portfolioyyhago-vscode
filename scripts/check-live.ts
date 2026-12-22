@@ -74,7 +74,14 @@ for (const e of extensionsFor("en")) assert.ok(!extensions.find((x) => x.id === 
 const chips = (s: string) => s.match(/`[^`]+`/g) ?? [];
 assert.equal(chips(get("docs/habilidades.md")).length, extensions.length, "uma badge por extensão em habilidades");
 assert.equal(chips(enGet("docs/habilidades.md").content).length, extensions.length, "uma badge por extensão em skills");
-assert.ok(get("docs/habilidades.md").includes("## :code: Linguagens") && enGet("docs/habilidades.md").content.includes("## :code: Languages"));
+assert.ok(get("docs/habilidades.md").includes("### :code: Linguagens") && enGet("docs/habilidades.md").content.includes("### :code: Languages"));
+const { ATUAIS, SKILL_LOGOS } = await import("../components/vscode/data.ts");
+assert.equal(ATUAIS.filter((n) => extensions.some((e) => e.name === n)).length, ATUAIS.length, "todo item de ATUAIS existe nas extensões");
+const hab = get("docs/habilidades.md");
+assert.ok(hab.indexOf("`NestJS`") < hab.indexOf("Também já trabalhei"), "o que uso hoje vem antes");
+assert.equal(new Set(chips(hab)).size, chips(hab).length, "nenhuma badge repetida");
+const fs = await import("node:fs");
+for (const e of [...extensions, ...extensionsFor("en")]) assert.ok(SKILL_LOGOS[e.name] && fs.existsSync(`public/skills/${SKILL_LOGOS[e.name]}.svg`), `ícone de ${e.name}`);
 const links = [...en.flatMap((f) => [...f.content.matchAll(/\]\(([a-z-]+\.md)(#[a-z]+)?\)/g)].map((m) => m[1]))];
 for (const l of links) assert.ok(en.some((f) => (f.alias ?? f.path).endsWith(`/${l}`) || f.path === l), `link interno ${l} existe em inglês`);
 const ptLinks = [...on.flatMap((f) => [...f.content.matchAll(/\]\(([a-z-]+\.md)(#[a-z]+)?\)/g)].map((m) => m[1]))];

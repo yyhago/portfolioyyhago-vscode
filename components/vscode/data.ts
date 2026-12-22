@@ -423,7 +423,7 @@ Me conta o que você precisa aqui embaixo. A mensagem chega direto no meu e-mail
     path: "docs/habilidades.md",
     content: `# :tools: Habilidades
 
-As tecnologias e práticas do meu dia a dia, separadas por área. Na aba [Extensões](extensoes), aqui do lado, cada uma tem uma página explicando o que é.
+Primeiro, o que eu uso no trabalho hoje. Depois, tudo com que eu também já trabalhei, separado por área. Na aba [Extensões](extensoes), aqui do lado, cada tecnologia tem uma página explicando o que é.
 
 {{habilidades}}
 `,
@@ -780,6 +780,7 @@ export const SKILL_LOGOS: Record<string, string> = {
   "Compreensão auditiva (Listening)": "listening", "Escrita e leitura em inglês": "reading", "Docker Compose": "docker", "Git and GitHub": "git",
   "Google Cloud": "gcp", "Linux and Bash": "linux", "Redis and BullMQ": "redis", "HTML5, CSS3 and Sass": "html",
   "Levantamento de requisitos": "requirements", "Requirements gathering": "requirements",
+  TypeORM: "typeorm", Zod: "zod", Cloudflare: "cloudflare", Stripe: "stripe", "Migração de legado": "legacy", "Legacy migration": "legacy",
   "JWT e RBAC": "jwt", "JWT and RBAC": "jwt", "Clean Architecture": "architecture", "MVC architecture": "mvc", Cybersecurity: "cyber",
 };
 
@@ -800,14 +801,18 @@ const ext = (cat: string, name: string, publisher: string, label: string, bg: st
   cat, name, publisher, label, bg, fg, desc, about,
 });
 
+// O que eu uso no trabalho hoje, em destaque no topo de habilidades.md, na ordem em que aparece.
+export const ATUAIS = [
+  "TypeScript", "Node.js", "NestJS", "Next.js", "React", "PostgreSQL", "Redis e BullMQ", "Zod", "Swagger",
+  "Docker", "Nginx", "VPS", "Amazon S3", "ERPs", "n8n", "Clean Architecture",
+];
+
 export const extensions: Ext[] = [
   ext("Linguagens", "TypeScript", "Microsoft", "TS", "#3178c6", "#fff", "JavaScript com tipagem estática.", "Superset do JavaScript com tipagem estática. Pega erro antes de rodar, melhora muito o autocomplete e deixa refatorar um sistema grande bem mais seguro."),
   ext("Linguagens", "JavaScript", "Ecma International", "JS", "#f7df1e", "#000", "A linguagem da web.", "A linguagem que roda em todo navegador e, com Node.js, também no servidor. Dinâmica, orientada a eventos e com o maior ecossistema de pacotes que existe."),
   ext("Linguagens", "Python", "Python Software Foundation", "Py", "#3776ab", "#ffd43b", "Automação, dados e APIs.", "Linguagem de sintaxe simples e legível, forte em automação, scripts, dados e IA. Tem biblioteca pronta para quase tudo."),
   ext("Linguagens", "PHP", "The PHP Group", "php", "#777bb4", "#fff", "A linguagem que move boa parte da web.", "Linguagem de servidor feita para a web, base do WordPress e de boa parte dos sites. A partir da versão 8 ganhou tipagem, JIT e muito mais performance."),
   ext("Linguagens", "SQL", "ISO/IEC", "SQL", "#4479a1", "#fff", "A linguagem dos bancos relacionais.", "Linguagem padrão para consultar e alterar bancos relacionais. Joins, índices e transações bem escritos fazem toda a diferença na performance."),
-  ext("Linguagens", "HTML5", "W3C", "H5", "#e34f26", "#fff", "Marcação da web.", "A estrutura de toda página web. Com tags semânticas, ajuda o Google a entender o conteúdo e os leitores de tela a navegar."),
-  ext("Linguagens", "CSS", "W3C", "CSS", "#1572b6", "#fff", "Estilo e layout.", "Define cor, tipografia e layout das páginas. Com Grid, Flexbox e media queries, o mesmo layout se adapta do celular ao monitor."),
 
   ext("Back-end", "Node.js", "OpenJS Foundation", "node", "#2b3a2b", "#8cc84b", "JavaScript no servidor.", "Runtime que executa JavaScript fora do navegador, no motor V8. O modelo assíncrono e não bloqueante aguenta muita requisição ao mesmo tempo com pouco recurso."),
   ext("Back-end", "NestJS", "NestJS", "Ns", "#1a1a1a", "#ea2845", "Framework para back-end escalável.", "Framework Node.js em TypeScript, com módulos, injeção de dependência e decorators, inspirado no Angular. Dá estrutura e padrão para back-ends que precisam crescer."),
@@ -828,6 +833,8 @@ export const extensions: Ext[] = [
   ext("Front-end", "Vite", "VoidZero", "Vi", "#646cff", "#fff", "Build rápido para o front-end.", "Ferramenta de build e servidor de desenvolvimento com hot reload quase instantâneo. Usa ES modules nativos no desenvolvimento e Rollup no build."),
   ext("Front-end", "Tailwind CSS", "Tailwind Labs", "Tw", "#0b1120", "#38bdf8", "CSS utilitário.", "Framework de CSS utilitário, em que o estilo vai direto nas classes do HTML. Evita CSS esquecido e mantém o design consistente."),
   ext("Front-end", "Sass", "Sass Team", "Sa", "#cc6699", "#fff", "CSS com variáveis e aninhamento.", "Pré-processador de CSS com variáveis, aninhamento e mixins. Mantém folhas de estilo grandes organizadas e fáceis de manter."),
+  ext("Front-end", "HTML5", "W3C", "H5", "#e34f26", "#fff", "Marcação da web.", "A estrutura de toda página web. Com tags semânticas, ajuda o Google a entender o conteúdo e os leitores de tela a navegar."),
+  ext("Front-end", "CSS", "W3C", "CSS", "#1572b6", "#fff", "Estilo e layout.", "Define cor, tipografia e layout das páginas. Com Grid, Flexbox e media queries, o mesmo layout se adapta do celular ao monitor."),
 
   ext("Bancos de dados", "PostgreSQL", "PostgreSQL Global Development Group", "Pg", "#336791", "#fff", "Banco relacional open source.", "Banco relacional open source e robusto, com transações ACID, JSONB, índices avançados e extensões. Aguenta de projeto pequeno a sistema crítico."),
   ext("Bancos de dados", "MySQL", "Oracle", "My", "#00758f", "#f29111", "Banco relacional popular na web.", "Um dos bancos relacionais mais usados na web, simples de operar e rápido na leitura. É a base do WordPress e de muitos e-commerces."),
@@ -914,11 +921,16 @@ Para pedir um orçamento, digite orcamento`,
   repos: `Repositórios públicos em https://github.com/yyhago
 
 Para ver mais, digite open repositorios.md`,
-  habilidades: `principais   TypeScript, Node.js, NestJS, Next.js, PostgreSQL
+  habilidades: `uso hoje     TypeScript, Node.js, NestJS, Next.js, React, PostgreSQL,
+             Redis, BullMQ, Zod, Swagger, Docker, Nginx, VPS, AWS S3,
+             ERPs, n8n, Clean Architecture
+
+já usei
 linguagens   TypeScript, JavaScript, Python, PHP, SQL
 back-end     Node.js, NestJS, Express, APIs REST, Prisma, TypeORM, Zod,
              Swagger, Redis, BullMQ, FastAPI, Flask
-front-end    Next.js, React, Angular, Redux, Vite, Tailwind CSS, Sass
+front-end    Next.js, React, Angular, Redux, Vite, Tailwind CSS, Sass,
+             HTML5, CSS
 bancos       PostgreSQL, MySQL, MongoDB, Supabase, Firebase
 segurança    JWT, RBAC, multitenancy, bcrypt
 infra        Linux, Docker, Docker Compose, Nginx, PM2, VPS, Cloudflare,

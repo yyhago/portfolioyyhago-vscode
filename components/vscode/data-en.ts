@@ -385,7 +385,7 @@ Tell me what you need right below. The message goes straight to my inbox and I'l
 
   "docs/habilidades.md": `# :tools: Skills
 
-The technologies and practices I use every day, grouped by area. In the [Extensions](extensoes) tab, right here on the side, each one has a page explaining what it is.
+First, what I use at work today. Then everything else I have also worked with, grouped by area. In the [Extensions](extensoes) tab, right here on the side, each technology has a page explaining what it is.
 
 {{habilidades}}
 `,
@@ -669,11 +669,16 @@ To ask for a quote, type quote`,
   repos: `Public repositories at https://github.com/yyhago
 
 To see more, type open repositories.md`,
-  habilidades: `core         TypeScript, Node.js, NestJS, Next.js, PostgreSQL
+  habilidades: `today        TypeScript, Node.js, NestJS, Next.js, React, PostgreSQL,
+             Redis, BullMQ, Zod, Swagger, Docker, Nginx, VPS, AWS S3,
+             ERPs, n8n, Clean Architecture
+
+also used
 languages    TypeScript, JavaScript, Python, PHP, SQL
 back-end     Node.js, NestJS, Express, REST APIs, Prisma, TypeORM, Zod,
              Swagger, Redis, BullMQ, FastAPI, Flask
-front-end    Next.js, React, Angular, Redux, Vite, Tailwind CSS, Sass
+front-end    Next.js, React, Angular, Redux, Vite, Tailwind CSS, Sass,
+             HTML5, CSS
 databases    PostgreSQL, MySQL, MongoDB, Supabase, Firebase
 security     JWT, RBAC, multitenancy, bcrypt
 infra        Linux, Docker, Docker Compose, Nginx, PM2, VPS, Cloudflare,

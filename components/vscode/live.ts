@@ -1,5 +1,5 @@
 import { dateLocale, localePath, pick, type Locale } from "../i18n";
-import { files as base, GITHUB, type VFile } from "./data";
+import { ATUAIS, files as base, GITHUB, type VFile } from "./data";
 import { EN_DOCS, extensionsFor } from "./data-en";
 import { PUBLICADOS } from "./depoimentos";
 
@@ -173,15 +173,31 @@ const CAT_ICON: Record<string, string> = {
   "DevOps e infraestrutura": "cloud", Integrações: "plug", "Automação e IA": "robot", Práticas: "checklist", Ferramentas: "wrench", Idiomas: "globe",
 };
 
-// A página de habilidades sai da lista de extensões, para as duas nunca ficarem diferentes.
+// A página de habilidades sai da lista de extensões, para as duas nunca ficarem diferentes:
+// primeiro o que eu uso hoje, depois o resto por área, sem repetir nenhuma.
 function habilidades(locale: Locale) {
+  const L = pick(locale);
   const pt = extensionsFor("pt");
+  const all = extensionsFor(locale);
+  const chip = (i: number) => `\`${all[i].name}\``;
+  const hoje = ATUAIS.map((n) => pt.findIndex((e) => e.name === n)).filter((i) => i >= 0);
   const groups = new Map<string, string[]>();
-  extensionsFor(locale).forEach((e, i) => {
+  all.forEach((e, i) => {
+    if (hoje.includes(i)) return;
     const title = `:${CAT_ICON[pt[i].cat] ?? "tools"}: ${e.cat}`;
-    groups.set(title, [...(groups.get(title) ?? []), `\`${e.name}\``]);
+    groups.set(title, [...(groups.get(title) ?? []), chip(i)]);
   });
-  return [...groups].map(([title, chips]) => `## ${title}\n\n${chips.join(" ")}`).join("\n\n");
+  return [
+    `## :star-full: ${L("O que eu uso hoje", "What I use today")}`,
+    "",
+    L("A stack do meu dia a dia no trabalho.", "The stack I work with every day."),
+    "",
+    hoje.map(chip).join(" "),
+    "",
+    `## :history: ${L("Também já trabalhei com", "I have also worked with")}`,
+    "",
+    ...[...groups].flatMap(([title, chips]) => [`### ${title}`, "", chips.join(" "), ""]),
+  ].join("\n");
 }
 
 export function buildFiles(gh: GitHubData | null, cvs: Cv[], images: string[] = [], locale: Locale = "pt"): VFile[] {
