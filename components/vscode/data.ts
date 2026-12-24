@@ -76,7 +76,7 @@ Desenho e construo APIs RESTful em **Node.js** e **NestJS**, organizadas com **C
 
 ### :layers: Plataformas completas
 
-Levo o projeto do banco de dados até a tela, com modelagem em PostgreSQL ou MySQL, API e front-end em **Next.js**, **React** ou **Angular**, com TypeScript de ponta a ponta. Foi assim que construí do zero uma loja virtual, um painel administrativo e um portal comercial que hoje rodam como um sistema só, e o novo e-commerce ficou **90% mais rápido** que a loja antiga.
+Levo o projeto do banco de dados até a tela, com modelagem em PostgreSQL ou MySQL, API e front-end em **Next.js**, **React** ou **Angular**, com TypeScript de ponta a ponta. Foi assim que construí do zero uma loja virtual, um painel administrativo e um portal comercial que hoje rodam como um sistema só, e o novo e-commerce ficou **100% mais rápido** que a loja antiga.
 
 ### :plug: Integração de sistemas
 
@@ -97,7 +97,7 @@ Coloco e mantenho tudo no ar, com VPS Linux, **Docker** e **Nginx**, SSL, Cloudf
 ## :rocket: Alguns números
 
 * **Mais de 23 projetos** com back-end em Node.js e NestJS
-* **90% mais rápido**, o novo e-commerce da Freecook comparado à loja antiga
+* **100% mais rápido**, o novo e-commerce da Freecook comparado à loja antiga
 * **40% menos tempo** gasto em operações manuais com as automações em Python
 * **4 ERPs integrados**, Bling, OMIE, ERPFLEX e Datasul/TOTVS
 * **23 cursos e certificados**, incluindo os preparatórios Microsoft Azure AZ-900, AI-900 e SC-900
@@ -134,7 +134,7 @@ Comecei como jovem aprendiz em 2025 e, de lá para cá, passei por uma consultor
 Responsável pela arquitetura e evolução técnica de todo o ecossistema de TI da empresa, com foco em performance, escalabilidade e automação de processos.
 
 * Arquitetei e construí do zero a plataforma digital que sustenta a operação de ponta a ponta, do pedido no e-commerce até a baixa no estoque, com loja virtual, painel administrativo, portal comercial e site institucional em um sistema único.
-* Conduzi a saída do legado em **WordPress** para uma stack própria em **Next.js, NestJS e TypeScript**, definindo padrões de código, estrutura de API e estratégia de migração sem interromper a operação. O novo e-commerce ficou **90% mais rápido** que a loja anterior.
+* Conduzi a saída do legado em **WordPress** para uma stack própria em **Next.js, NestJS e TypeScript**, definindo padrões de código, estrutura de API e estratégia de migração sem interromper a operação. O novo e-commerce ficou **100% mais rápido** que a loja anterior.
 * Desenvolvimento back-end em **PHP/MySQL** para o e-commerce legado durante a transição, com módulos e integrações sob medida.
 * Arquitetura de automações via **n8n**, orquestrando fluxos entre ERP, CRM e sistemas internos.
 * Migração de integração de ERP legado (**ERPFLEX**) para ERP atual (**OMIE**), garantindo consistência de estoque, pedidos e clientes.
@@ -399,7 +399,7 @@ Site institucional ou página de captação rápida no celular, bem posicionada 
 
 ### :history: E-commerce e saída de sistema legado
 
-Troco o sistema antigo por uma plataforma própria sem parar a operação, migrando por partes. Já fiz isso com uma operação inteira, do pedido no e-commerce até a nota fiscal, em **Next.js, NestJS e TypeScript**, e o novo e-commerce ficou 90% mais rápido que o antigo.
+Troco o sistema antigo por uma plataforma própria sem parar a operação, migrando por partes. Já fiz isso com uma operação inteira, do pedido no e-commerce até a nota fiscal, em **Next.js, NestJS e TypeScript**, e o novo e-commerce ficou 100% mais rápido que o antigo.
 
 ### :robot: Automação de processos
 

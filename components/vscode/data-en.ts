@@ -48,7 +48,7 @@ I design and build RESTful APIs in **Node.js** and **NestJS**, organized with **
 
 ### :layers: Complete platforms
 
-I take a project from the database all the way to the screen, with data modeling in PostgreSQL or MySQL, the API and a front-end in **Next.js**, **React** or **Angular**, with TypeScript end to end. That's how I built from scratch an online store, an admin dashboard and a sales portal that now run as a single system, and the new e-commerce is **90% faster** than the old store.
+I take a project from the database all the way to the screen, with data modeling in PostgreSQL or MySQL, the API and a front-end in **Next.js**, **React** or **Angular**, with TypeScript end to end. That's how I built from scratch an online store, an admin dashboard and a sales portal that now run as a single system, and the new e-commerce is **100% faster** than the old store.
 
 ### :plug: Systems integration
 
@@ -69,7 +69,7 @@ I deploy and keep everything running, with Linux VPS, **Docker** and **Nginx**, 
 ## :rocket: Some numbers
 
 * **More than 23 projects** with back-ends in Node.js and NestJS
-* **90% faster**, Freecook's new e-commerce compared to the old store
+* **100% faster**, Freecook's new e-commerce compared to the old store
 * **40% less time** spent on manual work thanks to the Python automations
 * **4 ERPs integrated**, Bling, OMIE, ERPFLEX and Datasul/TOTVS
 * **23 courses and certificates**, including the Microsoft Azure AZ-900, AI-900 and SC-900 prep courses
@@ -104,7 +104,7 @@ I started as an apprentice in 2025 and since then I've worked at a consulting fi
 Responsible for the architecture and technical evolution of the company's whole IT ecosystem, with a focus on performance, scalability and process automation.
 
 * I architected and built from scratch the digital platform that supports the operation end to end, from the e-commerce order to the stock update, with the online store, admin dashboard, sales portal and company website in a single system.
-* I led the move from legacy **WordPress** to an in-house stack in **Next.js, NestJS and TypeScript**, defining code standards, API structure and the migration strategy without interrupting the operation. The new e-commerce is **90% faster** than the previous store.
+* I led the move from legacy **WordPress** to an in-house stack in **Next.js, NestJS and TypeScript**, defining code standards, API structure and the migration strategy without interrupting the operation. The new e-commerce is **100% faster** than the previous store.
 * Back-end development in **PHP/MySQL** for the legacy e-commerce during the transition, with custom modules and integrations.
 * Architecture of **n8n** automations, orchestrating flows between the ERP, CRM and internal systems.
 * Migration of the legacy ERP integration (**ERPFLEX**) to the current ERP (**OMIE**), ensuring consistency of stock, orders and customers.
@@ -363,7 +363,7 @@ A company website or a lead capture page that's fast on mobile, ranks well on Go
 
 ### :history: E-commerce and legacy replacement
 
-I replace the old system with a custom platform without stopping the operation, migrating piece by piece. I've done it with an entire operation, from the e-commerce order to the invoice, in **Next.js, NestJS and TypeScript**, and the new e-commerce is 90% faster than the old one.
+I replace the old system with a custom platform without stopping the operation, migrating piece by piece. I've done it with an entire operation, from the e-commerce order to the invoice, in **Next.js, NestJS and TypeScript**, and the new e-commerce is 100% faster than the old one.
 
 ### :robot: Process automation
 
