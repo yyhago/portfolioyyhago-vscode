@@ -926,19 +926,16 @@ Para ver mais, digite open repositorios.md`,
              ERPs, n8n, Clean Architecture
 
 já usei
-linguagens   TypeScript, JavaScript, Python, PHP, SQL
-back-end     Node.js, NestJS, Express, APIs REST, Prisma, TypeORM, Zod,
-             Swagger, Redis, BullMQ, FastAPI, Flask
-front-end    Next.js, React, Angular, Redux, Vite, Tailwind CSS, Sass,
-             HTML5, CSS
-bancos       PostgreSQL, MySQL, MongoDB, Supabase, Firebase
+linguagens   JavaScript, Python, PHP, SQL
+back-end     Express, APIs REST, Prisma, TypeORM, FastAPI, Flask
+front-end    Angular, Redux, Vite, Tailwind CSS, Sass, HTML5, CSS
+bancos       MySQL, MongoDB, Supabase, Firebase
 segurança    JWT, RBAC, multitenancy, bcrypt
-infra        Linux, Docker, Docker Compose, Nginx, PM2, VPS, Cloudflare,
-             AWS S3, CI/CD, Vercel
+infra        Linux, Docker Compose, PM2, Cloudflare, CI/CD, Vercel
 integrações  OMIE, ERPFLEX, Datasul/TOTVS, Bling, RD Station, WooCommerce,
              Frenet, Stripe, PayPal
-automação    n8n, Apify, Google Gemini, LLMs, Streamlit
-práticas     Clean Architecture, MVC, levantamento de requisitos,
+automação    Apify, Google Gemini, LLMs, Streamlit
+práticas     MVC, levantamento de requisitos,
              migração de legado, Scrum, Kanban
 ferramentas  Git, GitHub, Postman, Figma, WordPress
 

@@ -674,19 +674,16 @@ To see more, type open repositories.md`,
              ERPs, n8n, Clean Architecture
 
 also used
-languages    TypeScript, JavaScript, Python, PHP, SQL
-back-end     Node.js, NestJS, Express, REST APIs, Prisma, TypeORM, Zod,
-             Swagger, Redis, BullMQ, FastAPI, Flask
-front-end    Next.js, React, Angular, Redux, Vite, Tailwind CSS, Sass,
-             HTML5, CSS
-databases    PostgreSQL, MySQL, MongoDB, Supabase, Firebase
+languages    JavaScript, Python, PHP, SQL
+back-end     Express, REST APIs, Prisma, TypeORM, FastAPI, Flask
+front-end    Angular, Redux, Vite, Tailwind CSS, Sass, HTML5, CSS
+databases    MySQL, MongoDB, Supabase, Firebase
 security     JWT, RBAC, multitenancy, bcrypt
-infra        Linux, Docker, Docker Compose, Nginx, PM2, VPS, Cloudflare,
-             AWS S3, CI/CD, Vercel
+infra        Linux, Docker Compose, PM2, Cloudflare, CI/CD, Vercel
 integrations OMIE, ERPFLEX, Datasul/TOTVS, Bling, RD Station, WooCommerce,
              Frenet, Stripe, PayPal
-automation   n8n, Apify, Google Gemini, LLMs, Streamlit
-practices    Clean Architecture, MVC, requirements gathering,
+automation   Apify, Google Gemini, LLMs, Streamlit
+practices    MVC, requirements gathering,
              legacy migration, Scrum, Kanban
 tools        Git, GitHub, Postman, Figma, WordPress
 
