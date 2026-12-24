@@ -133,13 +133,13 @@ Comecei como jovem aprendiz em 2025 e, de lá para cá, passei por uma consultor
 
 Responsável pela arquitetura e evolução técnica de todo o ecossistema de TI da empresa, com foco em performance, escalabilidade e automação de processos.
 
-* Arquitetei e construí do zero a plataforma digital que sustenta a operação de ponta a ponta, do pedido no e-commerce até a baixa no estoque, com loja virtual, painel administrativo, portal comercial e site institucional em um sistema único.
+* Arquitetei e construí do zero a plataforma digital que sustenta a operação de ponta a ponta, do pedido no e-commerce à emissão da nota fiscal e à baixa no estoque, com loja virtual, painel administrativo, portal comercial e site institucional em um sistema único.
 * Conduzi a saída do legado em **WordPress** para uma stack própria em **Next.js, NestJS e TypeScript**, definindo padrões de código, estrutura de API e estratégia de migração sem interromper a operação. O novo e-commerce ficou **100% mais rápido** que a loja anterior.
 * Desenvolvimento back-end em **PHP/MySQL** para o e-commerce legado durante a transição, com módulos e integrações sob medida.
-* Arquitetura de automações via **n8n**, orquestrando fluxos entre ERP, CRM e sistemas internos.
+* Arquitetura de automações via **n8n**, orquestrando fluxos entre ERP, CRM (**RD Station**) e sistemas internos, eliminando processos manuais de marketing e operações.
 * Migração de integração de ERP legado (**ERPFLEX**) para ERP atual (**OMIE**), garantindo consistência de estoque, pedidos e clientes.
 * Filas e processamento assíncrono com **Redis e BullMQ** para as tarefas em segundo plano da plataforma.
-* Armazenamento de arquivos via **Amazon S3** com presigned URLs e gestão de infraestrutura própria (**VPS, Docker, Nginx, SSL**) com backups automatizados.
+* Armazenamento de arquivos via **Amazon S3** com presigned URLs e gestão de infraestrutura própria (**VPS Linux, Docker, Nginx, SSL, Cloudflare**), com pipelines de **CI/CD** e backups automatizados.
 * Integração com gateways de pagamento, APIs REST e sistemas de logística (**Frenet**).
 
 Alguns dos sistemas que estão no ar.
@@ -161,11 +161,12 @@ PJ, meio período. Desenvolvimento e manutenção de APIs RESTful escaláveis em
 
 * Arquitetura e desenvolvimento de APIs com **Node.js, NestJS e TypeScript**, aplicando **Clean Architecture** para garantir manutenibilidade e escalabilidade em projetos de longo prazo.
 * Implementação de regras de negócio complexas, autenticação/autorização e integração com múltiplas APIs externas.
+* Modelagem dos bancos de dados dos projetos e, em alguns deles, construção das interfaces a partir dos protótipos do time de design no **Figma**.
 * Documentação técnica completa via **Swagger**, viabilizando consumo simultâneo por aplicações mobile (iOS) e front-end (**Angular**).
 * Atuação direta com clientes no levantamento de requisitos e definição de escopo técnico, traduzindo necessidades de negócio em arquitetura de sistema.
 * Gerenciamento de múltiplas demandas concorrentes com foco em entregas contínuas e qualidade de código, dentro de metodologias ágeis (Scrum/Kanban).
 
-Projetos entregues em domínios variados: agronegócio (Vitrine do Campo), saúde (Cardio Shop), gestão financeira (SAFE/ERICA), logística (Ships Manager), entre outros.
+Projetos entregues em domínios variados: agronegócio (Vitrine do Campo), saúde (Cardio Shop), gestão financeira (SAFE/ERICA), logística (Ships Manager), Minha Revenda e Cupom Clube, entre outros.
 
 Os 23 projetos em que trabalhei.
 
@@ -193,7 +194,7 @@ Modernização de aplicações corporativas legadas para ambiente industrial, co
 * Reconstrução de integrações com o ERP **Datasul (TOTVS)**, substituindo trocas manuais de dados por consumo direto de API, reduzindo risco de inconsistência entre sistemas.
 * Desenvolvimento de APIs RESTful em **PHP e Node.js**, com persistência em **MySQL e PostgreSQL**, para suportar as novas integrações.
 * Reconstrução de interfaces legadas com **Next.js e TypeScript**, modernizando a experiência sem interromper a operação em produção.
-* Levantamento técnico de requisitos junto à equipe de negócio, identificando gargalos na aplicação legada e propondo arquitetura de substituição.
+* Levantamento técnico de requisitos junto à equipe de negócio, identificando gargalos na aplicação legada e propondo arquitetura de substituição, com acompanhamento do desenvolvimento em **Progress**, linguagem do ERP.
 * Entrega de projeto de escopo fechado em 4 meses, com autonomia total sobre decisões técnicas e cronograma.
 
 Alguns dos clientes para quem desenvolvi.
@@ -212,7 +213,7 @@ Alguns dos clientes para quem desenvolvi.
 Primeira experiência corporativa, atuando no time de Cibersegurança com foco em automação de processos internos e proteção de dados.
 
 * Desenvolvimento de aplicações internas em **Python** (**Streamlit, FastAPI, Flask**) para suportar demandas específicas da área de segurança.
-* Criação de automações que reduziram em **40%** o tempo de operações manuais da equipe, meu primeiro contato real com a ideia de *automatizar antes de escalar*, que carrego até hoje.
+* Criação de automações que extraíam dados de planilhas Excel e geravam relatórios prontos para as equipes, reduzindo em **40%** o tempo de operações manuais da equipe, meu primeiro contato real com a ideia de *automatizar antes de escalar*, que carrego até hoje.
 * Estruturação de pipelines simples (**CI/CD**) para execução e monitoramento contínuo das automações.
 * Integração com múltiplos bancos de dados (**Supabase, Firebase, PostgreSQL, MySQL**) para consolidar fluxo de dados entre sistemas.
 * Apoio em práticas de segurança da informação, com foco em tratamento adequado de dados sensíveis.

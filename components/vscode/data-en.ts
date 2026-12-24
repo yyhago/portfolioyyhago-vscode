@@ -103,13 +103,13 @@ I started as an apprentice in 2025 and since then I've worked at a consulting fi
 
 Responsible for the architecture and technical evolution of the company's whole IT ecosystem, with a focus on performance, scalability and process automation.
 
-* I architected and built from scratch the digital platform that supports the operation end to end, from the e-commerce order to the stock update, with the online store, admin dashboard, sales portal and company website in a single system.
+* I architected and built from scratch the digital platform that supports the operation end to end, from the e-commerce order to invoice issuance and the stock update, with the online store, admin dashboard, sales portal and company website in a single system.
 * I led the move from legacy **WordPress** to an in-house stack in **Next.js, NestJS and TypeScript**, defining code standards, API structure and the migration strategy without interrupting the operation. The new e-commerce is **100% faster** than the previous store.
 * Back-end development in **PHP/MySQL** for the legacy e-commerce during the transition, with custom modules and integrations.
-* Architecture of **n8n** automations, orchestrating flows between the ERP, CRM and internal systems.
+* Architecture of **n8n** automations, orchestrating flows between the ERP, CRM (**RD Station**) and internal systems, eliminating manual work in marketing and operations.
 * Migration of the legacy ERP integration (**ERPFLEX**) to the current ERP (**OMIE**), ensuring consistency of stock, orders and customers.
 * Queues and asynchronous processing with **Redis and BullMQ** for the platform's background jobs.
-* File storage on **Amazon S3** with presigned URLs and management of our own infrastructure (**VPS, Docker, Nginx, SSL**) with automated backups.
+* File storage on **Amazon S3** with presigned URLs and management of our own infrastructure (**Linux VPS, Docker, Nginx, SSL, Cloudflare**), with **CI/CD** pipelines and automated backups.
 * Integration with payment gateways, REST APIs and logistics systems (**Frenet**).
 
 Some of the systems that are live.
@@ -131,11 +131,12 @@ Contractor, part time. Development and maintenance of scalable RESTful APIs in a
 
 * Architecture and development of APIs with **Node.js, NestJS and TypeScript**, applying **Clean Architecture** to ensure maintainability and scalability in long term projects.
 * Implementation of complex business rules, authentication/authorization and integration with multiple external APIs.
+* Design of the project databases and, in some projects, building the interfaces from the design team's **Figma** prototypes.
 * Complete technical documentation via **Swagger**, enabling simultaneous consumption by mobile (iOS) and front-end (**Angular**) applications.
 * Working directly with clients to gather requirements and define the technical scope, turning business needs into system architecture.
 * Managing multiple concurrent demands with a focus on continuous delivery and code quality, within agile methodologies (Scrum/Kanban).
 
-Projects delivered across varied domains: agribusiness (Vitrine do Campo), healthcare (Cardio Shop), financial management (SAFE/ERICA), logistics (Ships Manager), among others.
+Projects delivered across varied domains: agribusiness (Vitrine do Campo), healthcare (Cardio Shop), financial management (SAFE/ERICA), logistics (Ships Manager), Minha Revenda and Cupom Clube, among others.
 
 The 23 projects I worked on.
 
@@ -163,7 +164,7 @@ Modernization of legacy corporate applications for an industrial environment, fo
 * Rebuilding integrations with the **Datasul (TOTVS)** ERP, replacing manual data exchanges with direct API consumption, reducing the risk of inconsistency between systems.
 * Development of RESTful APIs in **PHP and Node.js**, with persistence in **MySQL and PostgreSQL**, to support the new integrations.
 * Rebuilding legacy interfaces with **Next.js and TypeScript**, modernizing the experience without interrupting production.
-* Technical requirements gathering with the business team, identifying bottlenecks in the legacy application and proposing a replacement architecture.
+* Technical requirements gathering with the business team, identifying bottlenecks in the legacy application and proposing a replacement architecture, while following development in **Progress**, the ERP's native language.
 * Delivery of a fixed scope project in 4 months, with full autonomy over technical decisions and schedule.
 
 Some of the clients I built for.
@@ -182,7 +183,7 @@ Some of the clients I built for.
 First corporate experience, working on the Cybersecurity team focused on internal process automation and data protection.
 
 * Development of internal applications in **Python** (**Streamlit, FastAPI, Flask**) to support specific demands of the security area.
-* Creation of automations that cut the team's manual operations time by **40%**, my first real contact with the idea of *automating before scaling*, which I carry to this day.
+* Creation of automations that extracted data from Excel spreadsheets and generated ready to use reports for the teams, cutting manual operations time by **40%**, my first real contact with the idea of *automating before scaling*, which I carry to this day.
 * Setup of simple pipelines (**CI/CD**) for continuous execution and monitoring of the automations.
 * Integration with multiple databases (**Supabase, Firebase, PostgreSQL, MySQL**) to consolidate data flow between systems.
 * Support in information security practices, focused on proper handling of sensitive data.

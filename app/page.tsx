@@ -30,8 +30,11 @@ function jsonLd() {
     sameAs: [GITHUB, LINKEDIN, INSTAGRAM],
     address: { "@type": "PostalAddress", addressLocality: "Hortolândia", addressRegion: "SP", addressCountry: "BR" },
     knowsLanguage: ["pt-BR", "en"],
-    alumniOf: [
+    affiliation: [
       { "@type": "CollegeOrUniversity", name: "Centro Universitário Estácio de Sá" },
+      { "@type": "CollegeOrUniversity", name: "Universidade Presbiteriana Mackenzie" },
+    ],
+    alumniOf: [
       { "@type": "EducationalOrganization", name: "ETEC Hortolândia" },
       { "@type": "EducationalOrganization", name: "SENAI Dr. Celso Charuri" },
     ],

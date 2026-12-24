@@ -120,7 +120,7 @@ const Neofetch = ({ gh, locale }: { gh: GitHubData | null; locale: Locale }) => 
     [L("Cargo", "Role"), L("Desenvolvedor Full Stack, com foco em back-end", "Full Stack Developer, back-end focus")],
     [L("Local", "Location"), L("Hortolândia, São Paulo, Brasil", "Hortolândia, São Paulo, Brazil")],
     ["Stack", "TypeScript, Node.js, NestJS, Next.js, PostgreSQL"],
-    [L("Estudo", "Studies"), L("Engenharia de Software e Técnico em Desenvolvimento de Sistemas", "Software Engineering and a Systems Development technical degree")],
+    [L("Estudo", "Studies"), L("Engenharia de Software (Estácio) e inglês (Mackenzie)", "Software Engineering (Estácio) and English (Mackenzie)")],
     [L("Contato", "Contact"), EMAIL],
   ];
   return (
